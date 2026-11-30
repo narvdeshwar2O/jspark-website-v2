@@ -26,7 +26,7 @@ const industryData = [
     title: "Disaster Management",
     products: "OPSUNITY HYDRA, OPSUNITY AI",
     body: "The state sees the flood before the river does. Basin-level forecasting for rainfall, floods, and landslides, hours before impact.",
-    whatYouGet: ["6 hours+ advance warning", "Basin-level forecasting", "Resource pre-positioning"],
+    whatYouGet: ["12 hours+ advance warning", "Basin-level forecasting", "Resource pre-positioning"],
 
     reverse: false
   },

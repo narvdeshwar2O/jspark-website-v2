@@ -1,3 +1,25 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/our-solutions",
+      "destination": "/products",
+      "permanent": true
+    },
+    {
+      "source": "/demo",
+      "destination": "/contact",
+      "permanent": true
+    }
+  ]
 }

@@ -28,7 +28,7 @@ export const detailedProducts = [
     ],
     stats: [
       { value: "3M+", label: "RIVERS AND STREAMS MAPPED", color: "orange" },
-      { value: "6h+", label: "ADVANCE WARNING", color: "black" },
+      { value: "12h+", label: "ADVANCE WARNING", color: "black" },
       { value: "100%", label: "SOURCE TRACED", color: "orange" },
       { value: "100%", label: "MADE IN INDIA", color: "black" },
     ]

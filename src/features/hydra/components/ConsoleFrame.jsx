@@ -21,7 +21,7 @@ const layoutSize = () => [document.documentElement.clientWidth, document.documen
 // slot shows the captured still instead. SCENES.md Scene 08 is
 // authoritative for every measure and string here.
 const FIGURES = [
-  { label: 'RAINFALL', value: '184', unit: 'mm / 6 h' },
+  { label: 'RAINFALL', value: '184', unit: 'mm / 12 h' },
   { label: 'EXPECTED DISCHARGE', value: '2,140', unit: 'm³/s' },
   { label: 'RIVER LEVEL', value: '4.2 m', unit: 'above baseline' },
   { label: 'CONFIDENCE', value: '91 %', unit: '' },

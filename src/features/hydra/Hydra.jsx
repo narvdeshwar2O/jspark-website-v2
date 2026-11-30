@@ -463,7 +463,7 @@ export default function Hydra() {
   let readouts
   let status
   if (scene === 6) {
-    readouts = [{ label: 'RAINFALL', value: '0', unit: 'mm / 6 h', valueRef: registerEl('rainVal') }]
+    readouts = [{ label: 'RAINFALL', value: '0', unit: 'mm / 12 h', valueRef: registerEl('rainVal') }]
     status = { tone: 'caution', label: 'HEAVY RAINFALL' }
   } else if (scene >= 7) {
     readouts = [
