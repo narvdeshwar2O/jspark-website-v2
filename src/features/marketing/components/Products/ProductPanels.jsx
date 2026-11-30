@@ -10,7 +10,7 @@ const products = [
     eyebrow: "INDIA'S FIRST AI HYDROLOGY MODEL",
     headline: "OpsUnity Hydra",
     body: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact. The State Sees the Flood Before the River Does.",
-    numbers: ["3M+ streams mapped", "6 hours+ advance warning", "4 hazards, one model", "IMD verified"],
+    numbers: ["3M+ streams mapped", "12 hours+ advance warning", "4 hazards, one model", "IMD verified"],
     imageFirst: false,
     video: "/assets/opshydra_gif.mp4"
   },

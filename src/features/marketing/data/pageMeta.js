@@ -10,7 +10,7 @@ export const PAGE_META = {
       'OpsUnity AI: The sovereign foundation with autonomous agent swarms, mathematical models, and unmetered local execution.',
       'OpsVision: Sovereign operational intelligence engine fusing events, assets, and signals into a unified ontology (UP 112 46% faster dispatch, 240M+ citizens).',
       'OpsMind: Sovereign document intelligence parsing CAD drawings, schematics, and P&IDs with 100% cited accuracy and zero hallucinations (NCRB NAFIS, DRDO DESIDOC, L&T Dubai).',
-      'OpsUnity Hydra: India\'s first AI hydrology model mapping 3,000,000+ streams with 6+ hours advance flood and landslide warnings.'
+      'OpsUnity Hydra: India\'s first AI hydrology model mapping 3,000,000+ streams with 12+ hours advance flood and landslide warnings.'
     ],
     schemaType: 'SoftwareApplication'
   },
@@ -73,10 +73,10 @@ export const PAGE_META = {
     description: 'India\'s first AI-enabled hydrology model. Hydra forecasts rainfall, floods, flash floods and rainfall-induced landslides at basin level, hours ahead.',
     canonical: 'https://jspark.ai/products/opsunity-hydra',
     heading: 'OpsUnity Hydra: AI Hydrology Model for Flood and Landslide Early Warning',
-    summary: `OpsUnity Hydra is India's first sovereign AI hydrology model. Mapping over 3,000,000 streams and rivers nationwide, Hydra forecasts rainfall, flash floods, and landslides down to specific valleys and tehsils with 6+ hours advance lead time. Integrates IMD automatic weather stations, Doppler radar, and satellite precipitation on air-gapped sovereign infrastructure.`,
+    summary: `OpsUnity Hydra is India's first sovereign AI hydrology model. Mapping over 3,000,000 streams and rivers nationwide, Hydra forecasts rainfall, flash floods, and landslides down to specific valleys and tehsils with 12+ hours advance lead time. Integrates IMD automatic weather stations, Doppler radar, and satellite precipitation on air-gapped sovereign infrastructure.`,
     highlights: [
       '3,000,000+ Streams: Complete topographical river basin runoff modeling.',
-      '6+ Hours Advance Warning: Gives Disaster Management Authorities critical evacuation lead time.',
+      '12+ Hours Advance Warning: Gives Disaster Management Authorities critical evacuation lead time.',
       'Verified Precision: Point-level rainfall forecasting validated against India Meteorological Department ground data.'
     ],
     schemaType: 'Product'

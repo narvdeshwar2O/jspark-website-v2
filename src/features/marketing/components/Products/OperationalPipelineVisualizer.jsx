@@ -24,7 +24,7 @@ const PIPELINES = {
       { id: "sat", name: "Satellite & Radar AWS", icon: Radio, metric: "3M+ Streams", status: "INGESTING" },
       { id: "dem", name: "Topography & DEM Grid", icon: Layers, metric: "Point Elevation", status: "CORRELATING" },
       { id: "ai", name: "Hydra AI Prediction Engine", icon: Cpu, metric: "Basin Risk Model", status: "COMPUTING" },
-      { id: "alert", name: "DM & SDMA Early Warning", icon: ShieldAlert, metric: "< 6h Lead Time", status: "DISPATCHED" },
+      { id: "alert", name: "DM & SDMA Early Warning", icon: ShieldAlert, metric: "< 12h Lead Time", status: "DISPATCHED" },
     ],
     liveLogs: [
       "14:05:02 · Alaknanda basin satellite precipitation stream acquired",
@@ -35,7 +35,7 @@ const PIPELINES = {
     ],
     stats: [
       { label: "Basin Streams", val: "3,000,000+" },
-      { label: "Advance Warning", val: "6 Hours+" },
+      { label: "Advance Warning", val: "12 Hours+" },
       { label: "Precision", val: "Point-Level" }
     ]
   },
