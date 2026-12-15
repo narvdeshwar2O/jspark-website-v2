@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
 import * as EmailValidator from "email-validator";
+import { Mail, Phone, Globe, MapPin } from "lucide-react";
 
 export function ContactLayout() {
   const [formData, setFormData] = useState({
@@ -142,12 +143,25 @@ export function ContactLayout() {
             <motion.div variants={item}>
               <h3 className="text-white font-black text-xl mb-6">Contact Us</h3>
               <div className="flex flex-col gap-4 font-mono text-sm">
-                <a href="mailto:sales@jspark.in" className="text-zinc-400 hover:text-[#FF5722] transition-colors">sales@jspark.in</a>
-                <a href="https://jspark.ai" className="text-zinc-400 hover:text-[#FF5722] transition-colors">jspark.ai</a>
-                <div className="text-zinc-400 text-xs mt-2 leading-relaxed">
-                  JSPARK AI Private Limited<br />
-                  A1, F-102, Sector 59<br />
-                  Noida, Uttar Pradesh 201301, India
+                <a href="mailto:sales@jspark.in" className="text-zinc-400 hover:text-[#FF5722] transition-colors flex items-center gap-2.5 group">
+                  <Mail className="w-4 h-4 text-[#FF5722] shrink-0 transition-transform duration-200 group-hover:scale-110" />
+                  <span>sales@jspark.in</span>
+                </a>
+                <a href="tel:+919871530999" className="text-zinc-400 hover:text-[#FF5722] transition-colors flex items-center gap-2.5 group">
+                  <Phone className="w-4 h-4 text-[#FF5722] shrink-0 transition-transform duration-200 group-hover:scale-110" />
+                  <span>+91 98715 30999</span>
+                </a>
+                <a href="https://jspark.ai" className="text-zinc-400 hover:text-[#FF5722] transition-colors flex items-center gap-2.5 group">
+                  <Globe className="w-4 h-4 text-[#FF5722] shrink-0 transition-transform duration-200 group-hover:scale-110" />
+                  <span>jspark.ai</span>
+                </a>
+                <div className="flex items-start gap-2.5 text-zinc-400 text-xs mt-2 leading-relaxed">
+                  <MapPin className="w-4 h-4 text-[#FF5722] shrink-0 mt-0.5" />
+                  <span>
+                    JSPARK AI Private Limited<br />
+                    A1, F-102, Sector 59<br />
+                    Noida, Uttar Pradesh 201301, India
+                  </span>
                 </div>
                 <p className="text-[#FF5722] text-[10px] tracking-widest uppercase mt-2">India &middot; GCC &middot; Europe</p>
               </div>

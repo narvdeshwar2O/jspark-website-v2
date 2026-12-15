@@ -125,14 +125,14 @@ export const PAGE_META = {
   },
   '/contact': {
     title: 'Contact JSPARK AI | Request a Sovereign AI Demonstration',
-    description: 'Request a demonstration of JSPARK AI\'s sovereign AI operating system. Email harish@jspark.in or call +91 9036126301. Noida, Uttar Pradesh, India.',
+    description: 'Request a demonstration of JSPARK AI\'s sovereign AI operating system. Email sales@jspark.in or call +91 98715 30999. Noida, Uttar Pradesh, India.',
     canonical: 'https://jspark.ai/contact',
     heading: 'Request a Sovereign Demonstration',
-    summary: `Request an on-premise demonstration or technical evaluation of JSPARK AI operating systems. Located in Noida, Uttar Pradesh, India. Contact: harish@jspark.in | +91 9036126301.`,
+    summary: `Request an on-premise demonstration or technical evaluation of JSPARK AI operating systems. Located in Noida, Uttar Pradesh, India. Contact: sales@jspark.in | +91 98715 30999.`,
     highlights: [
       'Headquarters: Noida, Uttar Pradesh, India.',
-      'Inquiries: harish@jspark.in',
-      'Telephone: +91 9036126301',
+      'Inquiries: sales@jspark.in',
+      'Telephone: +91 98715 30999',
       'Security Compliance: Compliant with Indian sovereign data residency and defense security standards.'
     ],
     schemaType: 'ContactPage'

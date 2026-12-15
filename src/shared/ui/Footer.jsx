@@ -23,7 +23,7 @@ const certifications = [
 ];
 
 import { Link } from 'react-router-dom';
-import { Mail, Globe, MapPin } from 'lucide-react';
+import { Mail, Phone, Globe, MapPin } from 'lucide-react';
 
 export function Footer() {
   return (
@@ -93,6 +93,13 @@ export function Footer() {
           >
             <Mail className="w-4 h-4 text-[#FF5722] shrink-0 transition-transform duration-200 group-hover:scale-110" />
             <span>sales@jspark.in</span>
+          </a>
+          <a
+            href="tel:+919871530999"
+            className="text-zinc-400 hover:text-white text-sm transition-colors font-mono flex items-center gap-2.5 group"
+          >
+            <Phone className="w-4 h-4 text-[#FF5722] shrink-0 transition-transform duration-200 group-hover:scale-110" />
+            <span>+91 98715 30999</span>
           </a>
           <a
             href="https://jspark.ai"
