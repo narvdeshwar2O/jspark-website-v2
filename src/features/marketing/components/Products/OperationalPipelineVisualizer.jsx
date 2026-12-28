@@ -45,7 +45,7 @@ const PIPELINES = {
       { id: "tele", name: "Dial 112 / CAD / IoT", icon: Database, metric: "150K Daily Events", status: "STREAMING" },
       { id: "fuse", name: "Entity Ontology Graph", icon: Network, metric: "Cross-District Link", status: "SYNCHRONIZED" },
       { id: "pred", name: "Pattern Reasoning Engine", icon: Cpu, metric: "Offender Dossier", status: "ANALYZING" },
-      { id: "act", name: "Unit Telemetry & Dispatch", icon: Zap, metric: "46% Faster Response", status: "ACTIVE" },
+      { id: "act", name: "Unit Telemetry & Dispatch", icon: Zap, metric: "38% Faster Response", status: "ACTIVE" },
     ],
     liveLogs: [
       "15:02:11 · Dial 112 emergency call event ingested at state intake",

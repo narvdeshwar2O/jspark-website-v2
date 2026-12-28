@@ -85,35 +85,35 @@ export function ContactLayout() {
               <form className="flex flex-col gap-6" onSubmit={handleSubmit}>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex flex-col gap-2">
-                    <label className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Name</label>
-                    <input required name="name" value={formData.name} onChange={handleChange} type="text" className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm" />
+                    <label htmlFor="contact-name" className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Name</label>
+                    <input id="contact-name" required name="name" autoComplete="name" value={formData.name} onChange={handleChange} type="text" className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm" />
                   </div>
                   <div className="flex flex-col gap-2">
-                    <label className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Organisation</label>
-                    <input required name="org" value={formData.org} onChange={handleChange} type="text" className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm" />
+                    <label htmlFor="contact-org" className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Organisation</label>
+                    <input id="contact-org" required name="org" autoComplete="organization" value={formData.org} onChange={handleChange} type="text" className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm" />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex flex-col gap-2">
                     <div className="flex justify-between">
-                      <label className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Official Email</label>
+                      <label htmlFor="contact-email" className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Official Email</label>
                       {errors.email && <span className="text-red-500 font-mono text-[9px]">{errors.email}</span>}
                     </div>
-                    <input required name="email" value={formData.email} onChange={handleChange} type="email" className={`bg-[#050505] border ${errors.email ? 'border-red-500/50 focus:border-red-500' : 'border-zinc-800 focus:border-[#FF5722]'} text-white px-4 py-3 outline-none transition-colors font-mono text-sm`} />
+                    <input id="contact-email" required name="email" autoComplete="email" value={formData.email} onChange={handleChange} type="email" className={`bg-[#050505] border ${errors.email ? 'border-red-500/50 focus:border-red-500' : 'border-zinc-800 focus:border-[#FF5722]'} text-white px-4 py-3 outline-none transition-colors font-mono text-sm`} />
                   </div>
                   <div className="flex flex-col gap-2">
                     <div className="flex justify-between">
-                      <label className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Phone</label>
+                      <label htmlFor="contact-phone" className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Phone</label>
                       {errors.phone && <span className="text-red-500 font-mono text-[9px]">{errors.phone}</span>}
                     </div>
-                    <input required name="phone" value={formData.phone} onChange={handleChange} type="tel" className={`bg-[#050505] border ${errors.phone ? 'border-red-500/50 focus:border-red-500' : 'border-zinc-800 focus:border-[#FF5722]'} text-white px-4 py-3 outline-none transition-colors font-mono text-sm`} />
+                    <input id="contact-phone" required name="phone" autoComplete="tel" value={formData.phone} onChange={handleChange} type="tel" className={`bg-[#050505] border ${errors.phone ? 'border-red-500/50 focus:border-red-500' : 'border-zinc-800 focus:border-[#FF5722]'} text-white px-4 py-3 outline-none transition-colors font-mono text-sm`} />
                   </div>
                 </div>
 
                 <div className="flex flex-col gap-2">
-                  <label className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Which operation do you want to see understood?</label>
-                  <select name="operation" value={formData.operation} onChange={handleChange} className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm appearance-none">
+                  <label htmlFor="contact-operation" className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Which operation do you want to see understood?</label>
+                  <select id="contact-operation" name="operation" value={formData.operation} onChange={handleChange} className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm appearance-none">
                     <option>Homeland Security</option>
                     <option>Disaster Management</option>
                     <option>Critical Infrastructure and Energy</option>
@@ -124,8 +124,8 @@ export function ContactLayout() {
                 </div>
 
                 <div className="flex flex-col gap-2">
-                  <label className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Message</label>
-                  <textarea required name="message" value={formData.message} onChange={handleChange} rows={4} className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm resize-none"></textarea>
+                  <label htmlFor="contact-message" className="text-zinc-400 font-mono text-[9px] tracking-widest uppercase">Message</label>
+                  <textarea id="contact-message" required name="message" value={formData.message} onChange={handleChange} rows={4} className="bg-[#050505] border border-zinc-800 focus:border-[#FF5722] text-white px-4 py-3 outline-none transition-colors font-mono text-sm resize-none"></textarea>
                 </div>
 
                 <button type="submit" className="mt-4 bg-[#FF5722] hover:bg-[#E64A19] text-white font-bold font-mono tracking-widest text-[11px] uppercase py-4 transition-colors">
@@ -160,7 +160,7 @@ export function ContactLayout() {
                   <span>
                     JSPARK AI Private Limited<br />
                     A1, F-102, Sector 59<br />
-                    Noida, Uttar Pradesh 201301, India
+                    Noida, Uttar Pradesh 201309, India
                   </span>
                 </div>
                 <p className="text-[#FF5722] text-[10px] tracking-widest uppercase mt-2">India &middot; GCC &middot; Europe</p>

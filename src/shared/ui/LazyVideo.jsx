@@ -4,6 +4,8 @@ export function LazyVideo({
   src,
   mobileSrc,
   poster,
+  width = 1280,
+  height = 720,
   className = '',
   containerClassName = '',
   objectFit = 'contain', // 'contain' prevents cropping text/diagrams on mobile
@@ -12,15 +14,31 @@ export function LazyVideo({
   const videoRef = useRef(null);
   const containerRef = useRef(null);
   const [isInView, setIsInView] = useState(false);
-  const [isMobile, setIsMobile] = useState(false);
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' ? window.matchMedia('(max-width: 767px)').matches : false
+  );
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(() =>
+    typeof window !== 'undefined' ? window.matchMedia('(prefers-reduced-motion: reduce)').matches : false
+  );
 
   useEffect(() => {
-    const checkMobile = () => {
-      setIsMobile(window.innerWidth < 768);
+    const mobileQuery = window.matchMedia('(max-width: 767px)');
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    const onMobileChange = (e) => setIsMobile(e.matches);
+    const onMotionChange = (e) => {
+      setPrefersReducedMotion(e.matches);
+      if (e.matches && videoRef.current) {
+        videoRef.current.pause();
+      }
     };
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-    return () => window.removeEventListener('resize', checkMobile);
+
+    mobileQuery.addEventListener('change', onMobileChange);
+    motionQuery.addEventListener('change', onMotionChange);
+    return () => {
+      mobileQuery.removeEventListener('change', onMobileChange);
+      motionQuery.removeEventListener('change', onMotionChange);
+    };
   }, []);
 
   useEffect(() => {
@@ -33,7 +51,7 @@ export function LazyVideo({
       ([entry]) => {
         setIsInView(entry.isIntersecting);
         if (videoRef.current) {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && !prefersReducedMotion) {
             const playPromise = videoRef.current.play();
             if (playPromise !== undefined) {
               playPromise.catch(() => {});
@@ -51,7 +69,7 @@ export function LazyVideo({
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [prefersReducedMotion]);
 
   const activeSrc = isMobile && mobileSrc ? mobileSrc : src;
 
@@ -70,7 +88,10 @@ export function LazyVideo({
         ref={videoRef}
         src={isInView ? activeSrc : undefined}
         poster={poster}
-        autoPlay
+        width={width}
+        height={height}
+        loading="lazy"
+        autoPlay={!prefersReducedMotion}
         loop
         muted
         playsInline

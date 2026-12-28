@@ -114,7 +114,7 @@ export function Footer() {
             <MapPin className="w-4 h-4 text-[#FF5722] shrink-0 mt-0.5" />
             <span>
               A1, F-102, Sector 59<br />
-              Noida, Uttar Pradesh 201301<br />
+              Noida, Uttar Pradesh 201309<br />
               India
             </span>
           </div>

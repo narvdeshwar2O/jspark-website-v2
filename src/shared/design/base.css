@@ -12,7 +12,9 @@
 }
 
 .animate-marquee-vertical {
-  animation: marquee-vertical 25s linear infinite;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: marquee-vertical 25s linear infinite;
+  }
 }
 
 /* Global reset and type utilities. Values come from tokens.css only. */

@@ -28,7 +28,7 @@ export const detailedCaseStudies = [
       }
     ],
     kpis: [
-      { kpi: "PRV Response Time", before: "~13:00 min", after: "7:55 min", improvement: "38% faster" },
+      { kpi: "PRV Response Time", before: "13:00 min", after: "7:55 min", improvement: "38% faster" },
       { kpi: "Repeat Incidents", before: "High across districts", after: "Reduced", improvement: "83% reduction" },
       { kpi: "ROIP Communication Load", before: "High (manual back-and-forth)", after: "Streamlined", improvement: "75% reduction" },
       { kpi: "Citizen Grievances", before: "Frequent escalations", after: "Controlled", improvement: "71% reduction" }
@@ -41,7 +41,7 @@ export const detailedCaseStudies = [
     num: "02",
     client: "National Crime Records Bureau (NCRB)",
     domain: "Homeland Security & Crime Intelligence",
-    headline: "Unifying 10M+ Fingerprint Profiles & Accelerating Cross-State Offender Trace",
+    headline: "Unifying 1.34 Cr+ Fingerprint Profiles & Accelerating Cross-State Offender Trace",
     product: "OpsVision",
     modules: "Ten-Print, Chance-Print, MESA Correlator, Crime Graph",
     summary: "OpsMind + Vision Crime Intelligence Layer was deployed at NCRB to unify state-wise crime data at national scale as well as sensitive fingerprint datasets (Ten-Print, Chance-Print, and MESA) with real-time match efficiency scoring and cross-state linkage detection.",
@@ -193,14 +193,14 @@ export const detailedCaseStudies = [
       }
     ],
     kpis: [
-      { kpi: "Incident Coordination Time", before: "14–22 min", after: "6–11 min", improvement: "35–55% faster" },
+      { kpi: "Incident Coordination Time", before: "14–22 min", after: "6–11 min", improvement: "50–57% faster" },
       { kpi: "Cross-Department Case Resolution", before: "48–96 hours", after: "18–40 hours", improvement: "40–60% faster" },
-      { kpi: "Citizen Service SLA Compliance", before: "55–68%", after: "78–89%", improvement: "+20% to +28%" },
+      { kpi: "Citizen Service SLA Compliance", before: "55–68%", after: "78–89%", improvement: "+21 to +23 pts" },
       { kpi: "Operational Visibility", before: "Fragmented", after: "Unified Command Layer (80–100%)", improvement: "Real-time situational awareness" },
       { kpi: "Manual Communication Overhead", before: "High", after: "Workflow-driven automated routing", improvement: "35–50% reduction" }
     ],
-    highlightMetric: "55% FASTER INTER-AGENCY DISPATCH",
-    keyTakeaway: "We reduced inter-agency incident coordination time by up to 55% and improved SLA compliance by ~25% by unifying Barcelona's traffic, utility, surveillance, and citizen service systems under a single ICCC command layer."
+    highlightMetric: "57% FASTER INTER-AGENCY DISPATCH",
+    keyTakeaway: "We reduced inter-agency incident coordination time by 50–57% and improved SLA compliance by 21–23 percentage points by unifying Barcelona's traffic, utility, surveillance, and citizen service systems under a single ICCC command layer."
   },
   {
     id: "munich-electrification",

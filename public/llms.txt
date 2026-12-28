@@ -30,7 +30,7 @@ JSPARK AI is an Indian deep-tech company engineering sovereign, air-gapped artif
 
 ## Verified National-Scale Deployments
 
-- **Uttar Pradesh 112 (UP Police)** (https://jspark.ai/case-studies): Operational intelligence layer serving 240M+ citizens across all 75 districts. Misrouted emergency calls reduced from 23% to 4%, dispatch response improved by 46% (avg response time reduced from ~13 min to 7:55 min). 83% reduction in repeat incidents.
+- **Uttar Pradesh 112 (UP Police)** (https://jspark.ai/case-studies): Operational intelligence layer serving 240M+ citizens across all 75 districts. Misrouted emergency calls reduced from 23% to 4%, dispatch response improved by 38% (avg response time reduced from 13:00 min to 7:55 min). 83% reduction in repeat incidents.
 - **National Crime Records Bureau (NCRB) NAFIS** (https://jspark.ai/case-studies): Fingerprint intelligence system turning fingerprint matches into offender profiles and pattern dossiers in seconds across 36 states and union territories. 90% faster crime data processing.
 - **Power Grid Corporation of India Limited (PGCIL) / Power Utilities**: Predictive maintenance, grid asset telemetry, substation monitoring, and transmission line contingency forecasting.
 - **Karnataka Municipal Data Society (KMDS)**: Smart city command layer across 30 municipal districts unifying traffic, utilities, surveillance, and civic grievances.

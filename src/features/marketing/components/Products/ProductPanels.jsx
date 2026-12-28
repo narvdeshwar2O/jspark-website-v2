@@ -19,7 +19,7 @@ const products = [
     eyebrow: "SOVEREIGN OPERATIONAL INTELLIGENCE",
     headline: "Ops Vision",
     body: "One living model of your entire operation, every asset, event, signal, and record fused into a single intelligence picture.",
-    numbers: ["24 Cr citizens protected", "1.34 Cr offender records", "23% to 4% misrouted calls", "46% faster response"],
+    numbers: ["24 Cr citizens protected", "1.34 Cr offender records", "23% to 4% misrouted calls", "38% faster response"],
     imageFirst: true,
     video: "/assets/opsvision.mp4"
   },
