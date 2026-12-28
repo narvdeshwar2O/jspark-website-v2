@@ -4,6 +4,8 @@ const navLinks = [
   { label: "Products", href: "/products" },
   { label: "Industries", href: "/industries" },
   { label: "Case Studies", href: "/case-studies" },
+  { label: "Newsroom", href: "/newsroom" },
+  { label: "Trust", href: "/trust" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -20,6 +22,7 @@ const certifications = [
   "ISO 9001:2015",
   "CMMI Level 3",
   "DPIIT DIPP194871",
+  "DGFT IEC AAGCJ6835P",
 ];
 
 import { Link } from 'react-router-dom';
@@ -74,15 +77,15 @@ export function Footer() {
         </div>
 
         {/* Navigation */}
-        <div className="flex flex-col gap-4">
+        <nav aria-label="Footer navigation" className="flex flex-col gap-4">
           <p className="text-zinc-300 text-[9px] font-mono tracking-[0.3em] uppercase mb-2">Navigation</p>
           {navLinks.map((link) =>
-            <Link key={link.href} to={link.href} className="text-zinc-400 hover:text-white text-sm transition-colors duration-200 flex items-center gap-2 group">
+            <Link key={link.href} to={link.href} className="text-zinc-400 hover:text-white focus-visible:outline-none focus-visible:text-white text-sm transition-colors duration-200 flex items-center gap-2 group">
               <span className="w-0 h-px bg-[#FF5722] group-hover:w-4 transition-all duration-300"></span>
               {link.label}
             </Link>
           )}
-        </div>
+        </nav>
 
         {/* Contact */}
         <div className="flex flex-col gap-4">
@@ -113,9 +116,9 @@ export function Footer() {
           <div className="flex items-start gap-2.5 pt-2 text-zinc-300 text-xs leading-relaxed">
             <MapPin className="w-4 h-4 text-[#FF5722] shrink-0 mt-0.5" />
             <span>
-              A1, F-102, Sector 59<br />
-              Noida, Uttar Pradesh 201309<br />
-              India
+              A-1, F-102A, Sector-59<br />
+              Noida, Gautam Buddha Nagar<br />
+              Uttar Pradesh 201301, India
             </span>
           </div>
 
@@ -170,7 +173,12 @@ export function Footer() {
           <p className="text-zinc-400 text-[10px] font-mono tracking-widest">
             &copy; {new Date().getFullYear()} JSPARK AI Private Limited &middot; CIN U62099UP2024PTC214091
           </p>
-          <p className="text-zinc-400 text-[10px] font-mono tracking-widest">India &middot; GCC &middot; Europe</p>
+          <nav aria-label="Legal and trust links" className="flex flex-wrap items-center gap-5 text-zinc-400 text-[10px] font-mono tracking-widest">
+            <Link to="/trust" className="py-1 hover:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#FF5722] rounded-sm transition-colors">Trust</Link>
+            <Link to="/privacy-policy" className="py-1 hover:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#FF5722] rounded-sm transition-colors">Privacy Policy</Link>
+            <Link to="/terms" className="py-1 hover:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#FF5722] rounded-sm transition-colors">Terms</Link>
+            <Link to="/newsroom" className="py-1 hover:text-white focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#FF5722] rounded-sm transition-colors">Newsroom</Link>
+          </nav>
         </div>
       </div>
 

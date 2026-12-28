@@ -35,7 +35,7 @@ export function ContactHero() {
         </motion.h1>
 
         <motion.p variants={item} className="text-zinc-400 text-lg leading-relaxed max-w-2xl">
-          Bring us your hardest operation. We will show it to you understood end to end, on your environment, your data, and your threat model. Mission-ready in 72 hours. NDA-first. On-site or in our air-gapped lab.
+          Bring us your hardest operation. NDA-first call in 24h; sandbox demo in 72h on your environment, your data, and your threat model—on-site or in our sovereign lab.
         </motion.p>
       </motion.div>
     </section>);

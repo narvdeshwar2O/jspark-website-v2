@@ -15,6 +15,10 @@ const Industries = lazy(() => import('./pages/Industries'))
 const CaseStudies = lazy(() => import('./pages/CaseStudies'))
 const Contact = lazy(() => import('./pages/Contact'))
 const Apply = lazy(() => import('./pages/Apply'))
+const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
+const Terms = lazy(() => import('./pages/Terms'))
+const Trust = lazy(() => import('./pages/Trust'))
+const Newsroom = lazy(() => import('./pages/Newsroom'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
 const routes = [
@@ -26,6 +30,10 @@ const routes = [
   { path: "/case-studies", element: <CaseStudies /> },
   { path: "/contact", element: <Contact /> },
   { path: "/apply", element: <Apply /> },
+  { path: "/privacy-policy", element: <PrivacyPolicy /> },
+  { path: "/terms", element: <Terms /> },
+  { path: "/trust", element: <Trust /> },
+  { path: "/newsroom", element: <Newsroom /> },
   { path: "*", element: <NotFound /> },
 ];
 
@@ -115,7 +123,11 @@ function AppLayout() {
     '/industries',
     '/case-studies',
     '/contact',
-    '/apply'
+    '/apply',
+    '/privacy-policy',
+    '/terms',
+    '/trust',
+    '/newsroom'
   ];
 
   const isKnownRoute =

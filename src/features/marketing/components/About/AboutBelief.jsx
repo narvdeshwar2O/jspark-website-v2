@@ -27,10 +27,10 @@ export function AboutBelief() {
             </motion.div>
             <motion.div variants={fadeUp} className="flex flex-col gap-6">
               <p className="text-zinc-400 text-base leading-relaxed text-justify">
-                Intelligence is the new infrastructure. A nation that rents its intelligence from a foreign cloud does not own its decisions. JSPARK AI exists so that the defence establishment, the home department, the disaster authority, and the power utility can run the most capable AI in the world without a single byte leaving their command.
+                Intelligence is the new infrastructure. An institution that rents its intelligence from a foreign cloud does not own its decisions. JSPARK AI exists so that the defence establishment, the home department, the disaster authority, and the power utility can run mission-critical AI without a single byte leaving their command.
               </p>
               <p className="text-zinc-400 text-base leading-relaxed text-justify">
-                Every system we build runs air-gapped, on your hardware, under your control. No internet. No foreign cloud. No per-query meter. No external dependency of any kind. Your data, your models, your sovereignty, permanently.
+                Every system we build is engineered for sovereign, on-premises deployment on your hardware, under your control—with air-gapped mode supported for isolated OpsVision, OpsMind, and OpsUnity AI installations. Your data, your models, your sovereignty, permanently.
               </p>
             </motion.div>
           </motion.div>
@@ -48,14 +48,14 @@ export function AboutBelief() {
             <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-black tracking-tighter text-white mb-10">What We Have Built</motion.h2>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
               <motion.p variants={fadeUp} className="text-zinc-400 text-base leading-relaxed text-justify">
-                Founded in Noida, Uttar Pradesh, and incorporated in December 2024, JSPARK AI went from a first line of code to live inside the world&apos;s largest emergency response system and the world&apos;s largest crime records database. In the same period we built India&apos;s first AI-enabled hydrology model and had its forecast outcomes verified by the India Meteorological Department.
+                Founded in Noida, Gautam Buddha Nagar, Uttar Pradesh, and incorporated on December 28, 2024, JSPARK AI went from a first line of code to live inside UP 112 (75 districts, 24 crore+ citizens served) and NCRB NAFIS (36 States &amp; UTs, 1.34 crore+ records). In the same period we built an indigenous AI-enabled hydrology model (OpsUnity Hydra) and earned an April 2026 IMD Technical Assessment Certificate on the August 2025 Dharali flash flood retrospective PoC.
               </motion.p>
               <motion.p variants={fadeUp} className="text-zinc-400 text-base leading-relaxed text-justify">
-                Today JSPARK AI products run across India, the Gulf, and Europe, in police command centres, national databases, state disaster authorities, smart cities, utilities, and vehicle fleets.
+                Today JSPARK AI products operate in live institutional deployments across India, with GCC and Europe as target expansion markets for sovereign command and utility infrastructure.
               </motion.p>
             </div>
             <motion.div variants={fadeUp} className="flex flex-wrap gap-3 mt-12">
-              {["INDIA", "GCC", "EUROPE"].map((loc) =>
+              {["INDIA (LIVE)", "GCC (TARGET)", "EUROPE (TARGET)"].map((loc) =>
               <span key={loc} className="border border-zinc-800 text-zinc-400 font-mono text-[10px] tracking-widest px-4 py-2 uppercase">{loc}</span>
               )}
             </motion.div>

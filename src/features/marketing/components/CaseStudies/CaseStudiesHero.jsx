@@ -40,7 +40,7 @@ export function CaseStudiesHero() {
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mt-12">
           <motion.p variants={item} className="text-zinc-400 text-sm md:text-base font-mono leading-relaxed max-w-xl border-l-2 border-[#FF5722] pl-6">
-            Measured results from air-gapped deployments across India, the Gulf, and Europe. No theoretical limits. Only live operational metrics.
+            Measured results from live sovereign, on-premises deployments in India alongside reference architectures. Only verifiable operational metrics.
           </motion.p>
           <motion.div variants={item} className="text-right">
             <p className="text-zinc-400 text-[10px] font-mono tracking-widest uppercase mb-1">SYSTEM STATUS</p>

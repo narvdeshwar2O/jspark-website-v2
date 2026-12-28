@@ -10,14 +10,14 @@ const cases = [
   headline: "World's Largest Emergency Response System",
   tag: "HOMELAND SECURITY",
   stats: [
-  { value: "38%", label: "Faster response" },
+  { value: "< 6 min", label: "Avg dispatch response" },
   { value: "23% → 4%", label: "Misrouted calls" },
   { value: "71%", label: "Fewer complaints" },
   { value: "75%", label: "Ops overhead down" }],
 
   body: (
     <>
-      <span className="text-[#FF5722] font-bold drop-shadow-[0_0_8px_rgba(255,87,34,0.4)]">OpsVision</span> is the operational intelligence layer for <span className="text-white font-semibold">UP 112</span>, serving about <span className="text-white font-medium">24 crore people</span>. It cut emergency calls misrouted to the wrong district from <span className="text-zinc-500 line-through mr-1">23%</span> to <span className="text-white font-medium">4%</span>, made average response <span className="text-white font-semibold">38% faster</span>, and advises on PRV allocation from timestamped, geolocated crime patterns. With <span className="text-white font-semibold">OpsVision Ontology</span> now live, calls, vehicles, districts and events sit in one connected model that command staff can query directly.
+      <span className="text-[#FF5722] font-bold drop-shadow-[0_0_8px_rgba(255,87,34,0.4)]">OpsVision</span> is the operational intelligence layer for <span className="text-white font-semibold">UP 112</span>, serving <span className="text-white font-medium">24 crore+ citizens</span> across <span className="text-white font-semibold">75 districts</span>. It cut emergency calls misrouted to the wrong district from <span className="text-zinc-500 line-through mr-1">23%</span> to <span className="text-white font-medium">4%</span>, brought average dispatch response <span className="text-white font-semibold">under 6 minutes</span>, and advises on PRV allocation from timestamped, geolocated crime patterns. With <span className="text-white font-semibold">OpsVision Ontology</span> now live, calls, vehicles, districts and events sit in one connected model that command staff can query directly.
     </>
   ),
 },
@@ -29,7 +29,7 @@ const cases = [
   tag: "CRIME INTELLIGENCE",
   stats: [
   { value: "5 sec", label: "Pattern Analysis" },
-  { value: "1.34 Cr", label: "Records on one dashboard" },
+  { value: "1.34 Cr+", label: "Records on one dashboard" },
   { value: "36", label: "States & UTs, one view" },
   { value: "3,850", label: "Operators self-served" }],
 

@@ -5,18 +5,18 @@ import { motion } from "framer-motion";
 const pillars = [
 {
   title: "Sovereignty",
-  subtitle: "Air-gapped by design",
-  text: "Runs fully offline on your hardware with military-grade cryptographic controls and full audit integrity. Your data never leaves your command."
+  subtitle: "On-premises by design",
+  text: "Sovereign, on-premises deployment on your hardware with military-grade cryptographic controls and air-gapped mode supported for isolated installations."
 },
 {
   title: "Intelligence",
-  subtitle: "Unmetered, unlimited",
-  text: "Purpose-built engines for mission-critical decisions and forecasting. Reasoning at whatever depth the mission demands, with no token limits and no external calls."
+  subtitle: "Zero-token deterministic runtime",
+  text: "Compiled deterministic runtime (zero-token hot path) with local LLM exception handling, hardware-bounded throughput, and no per-token API billing."
 },
 {
   title: "Scale",
   subtitle: "Proven at national level",
-  text: "Live in the world's largest emergency response system, India's largest crime records database, and state-level disaster management."
+  text: "Live in UP 112 (75 districts, 24 crore+ citizens served), NCRB NAFIS (36 States & UTs, 1.34 crore+ records), and state-level disaster forecasting."
 }];
 
 

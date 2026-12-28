@@ -38,7 +38,7 @@ export function ProductsHero() {
         </motion.h1>
 
         <motion.p variants={item} className="text-zinc-400 text-lg md:text-xl leading-relaxed max-w-2xl mb-16">
-          Three products on one sovereign foundation. Each runs air-gapped, unmetered, and inside your walls.
+          Three products on one sovereign foundation. Built for on-premises deployment with no per-token API billing, and air-gapped mode for isolated installations.
         </motion.p>
 
 

@@ -2,26 +2,28 @@
 The Sovereign AI Operating System for missions that cannot fail. Built in India. Deployed at national scale.
 
 ## Core Platform
-JSPARK AI builds the intelligence infrastructure for nation-scale operations. Our platform handles missions in Homeland Security, Disaster Management, Critical Infrastructure, Energy, and Defence.
+JSPARK AI builds sovereign, on-premises intelligence infrastructure for nation-scale operations. Our platform handles missions in Homeland Security, Disaster Management, Critical Infrastructure, Energy, and Defence.
 
 ## Products
-1. **OpsUnity AI (Foundation Platform)**: The sovereign foundation. Agent swarms, quant engines, mathematical models, and language models with no token limits and no external calls. Every JSPARK product runs on it.
-2. **OpsMind**: Sovereign Document Intelligence. Reads engineering drawings, schematics, and archives at the level of a domain engineer. Queried like a conversation. Every answer traced to its source.
-3. **OpsVision**: Sovereign Operational Intelligence. A domain-agnostic, ontology-driven operational intelligence engine that fuses every asset, event and signal into one living model of your operation, runs entirely within your walls, and answers in seconds.
-4. **OpsUnity Hydra**: AI Hydrology Model. Forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact. Mapped over 3 million rivers and streams. Verified by the India Meteorological Department.
+1. **OpsUnity AI (Foundation Platform)**: The sovereign foundation powered by a compiled deterministic runtime (zero-token hot path) with local LLM exception handling, hardware-bounded throughput, and no per-token API billing. Every JSPARK product runs on it.
+2. **OpsMind**: Sovereign Document Intelligence. Reads engineering drawings, schematics, and archives at the level of a domain engineer with 100% source-cited responses.
+3. **OpsVision**: Sovereign Operational Intelligence. A domain-agnostic, ontology-driven operational intelligence engine that fuses every asset, event, and signal into one living model of your operation, runs on-premises within your walls, and answers in seconds.
+4. **OpsUnity Hydra**: Indigenous AI-Enabled Hydrology Model. Forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level with up to 12 hours advance warning (basin-dependent). Mapped over 3 million rivers and streams. April 2026 IMD Technical Assessment Certificate (retrospective PoC on August 2025 Dharali flash flood, Uttarkashi).
 
 ## Real-World Deployments
-- **Uttar Pradesh 112**: OpsVision is the operational intelligence layer for UP 112, serving about 24 crore people across 75 districts. It cut emergency calls misrouted to the wrong district from 23% to 4%, made average response 38% faster, and advises on PRV allocation from timestamped, geolocated crime patterns. With OpsVision Ontology now live, calls, vehicles, districts and events sit in one connected model that command staff can query directly.
-- **National Crime Records Bureau (NCRB)**: India's Largest Crime database for Fingerprints - NAFIS. OpsVision is the operational intelligence layer inside NAFIS. It turns every fingerprint match into an offender profile, first-timer or repeat, with the criminal pattern attached, and gives NCRB a single dashboard across all NAFIS processes with reports in seconds instead of hours.
+- **Uttar Pradesh 112**: OpsVision is the operational intelligence layer for UP 112, serving 24 crore+ citizens across 75 districts. It cut emergency calls misrouted to the wrong district from 23% to 4%, brought average dispatch response under 6 minutes, and advises on PRV allocation from timestamped, geolocated crime patterns.
+- **National Crime Records Bureau (NCRB)**: India's largest crime database for fingerprints — NAFIS. OpsVision is the operational intelligence layer inside NAFIS across 36 States & UTs, unifying 1.34 crore+ offender records with linked dossier enrichment in seconds.
 
-## Certifications & Compliance
+## Certifications & IDs
 - ISO/IEC 42001:2023
 - ISO 27001:2022
 - ISO 9001:2015
 - CMMI Level 3
-- DPIIT DIPP194871
+- DPIIT (DIPP194871)
+- DGFT IEC (AAGCJ6835P — registered for international trade)
 
 ## Contact Information
+- Phone: +91 98715 30999
 - Email: sales@jspark.in
 - Website: https://jspark.ai
-- HQ: A1, F-102, Sector 59, Noida, Uttar Pradesh 201309, India (India · GCC · Europe)
+- Registered Office: A-1, F-102A, Sector-59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301, India

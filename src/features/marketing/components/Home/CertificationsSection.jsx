@@ -8,7 +8,7 @@ const certs = [
 { code: "ISO 9001:2015", label: "Quality Management" },
 { code: "CMMI Level 3", label: "Process Maturity" },
 { code: "DPIIT Recognised", label: "DIPP194871" },
-{ code: "IEC Registered", label: "Cleared for International Engagements" }];
+{ code: "DGFT IEC", label: "AAGCJ6835P · Registered for International Trade" }];
 
 
 export function CertificationsSection() {

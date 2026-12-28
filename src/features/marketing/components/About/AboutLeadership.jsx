@@ -5,19 +5,19 @@ import { motion } from "framer-motion";
 const leaders = [
 {
   name: "Harish Goswami",
-  title: "CHIEF EXECUTIVE OFFICER & FOUNDER",
+  title: "CEO & CO-FOUNDER",
   linkedin: "https://www.linkedin.com/in/harishgoswamicse/",
   image: "/founder/ceo.png",
-  body: "Serial entrepreneur, two exits, 15+ years building and selling technology companies since 2009. Founded Toprankers, a Stanford Seed Programme company, 6M+ active learners, and ViDU Tech, acquired by Classplus, backed by Sequoia Capital and Tiger Global. Computer Science engineer by training, product architect by instinct. Now builds the sovereign AI operating system for the institutions that cannot fail.",
-  tags: ["2 exits", "6M+ users", "Stanford Seed", "Sovereign AI architect"]
+  body: "Computer science engineer and B2B technology entrepreneur with over a decade of experience leading commercial software and enterprise sales operations before founding JSPARK AI.",
+  tags: ["Computer Science Engineer", "B2B Enterprise Software", "Commercial Operations", "Sovereign AI Architecture"]
 },
 {
   name: "Ashutosh Kukreti",
-  title: "CHIEF TECHNOLOGY OFFICER & FOUNDER",
+  title: "CO-FOUNDER & CTO",
   linkedin: "https://www.linkedin.com/in/ashutosh-kukreti-5417b918/",
   image: "/founder/cto.png",
-  body: "18+ years of carrier-grade engineering leadership across Airtel, COLT, Telstra, Wipro, and Optus. Architected mission-critical telecom and network infrastructure across India, Europe, and Australia, and data platforms processing billions of network events a day. Brings zero-failure engineering discipline to every JSPARK product, from the air-gapped foundation to the command console.",
-  tags: ["18+ years carrier-grade", "5 telecom giants", "3 continents", "Big data at national scale"]
+  body: "15+ years of experience spanning big data, telecom networks, and SCADA industrial systems. Architected mission-critical infrastructure platforms and high-throughput data pipelines, bringing zero-failure engineering discipline to every sovereign JSPARK deployment.",
+  tags: ["15+ years experience", "Big data platforms", "Telecom networks", "SCADA industrial systems"]
 }];
 
 
@@ -41,7 +41,7 @@ export function AboutLeadership() {
             LEADERSHIP
           </p>
           <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white">
-            Two Exits. Three Continents.<br className="hidden md:block" /> Zero Downtime.
+            Engineering Discipline.<br className="hidden md:block" /> Zero Downtime.
           </h2>
         </div>
 

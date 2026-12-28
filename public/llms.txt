@@ -2,42 +2,38 @@
 
 > The Sovereign AI Operating System for missions that cannot fail. Built in India. Deployed at national scale.
 
-JSPARK AI is an Indian deep-tech company engineering sovereign, air-gapped artificial intelligence operating systems for mission-critical infrastructure across Homeland Security, Disaster Management, Critical Infrastructure, Power Utilities, and Defence.
+JSPARK AI is an Indian deep-tech enterprise engineering sovereign, on-premises artificial intelligence operating systems for mission-critical infrastructure across Homeland Security, Disaster Management, Critical Infrastructure, Power Utilities, and Defence.
 
 ## Company & Leadership
 
-- **Company**: JSPARK AI Private Limited
-- **Headquarters**: Noida, Uttar Pradesh, India
+- **Legal Entity**: JSPARK AI Private Limited · CIN: U62099UP2024PTC214091 (Incorporated December 28, 2024)
+- **Registered Office**: A-1, F-102A, Sector-59, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301, India
 - **Founders & Leadership**:
-  - **Harish Goswami** (CEO & Founder): Serial entrepreneur, 2 exits, 15+ years building and scaling deep-tech ventures (Toprankers - Stanford Seed, ViDU Tech acquired by Classplus / Sequoia / Tiger Global). Computer Science engineer and sovereign AI architect. [LinkedIn](https://www.linkedin.com/in/harishgoswamicse/)
-  - **Ashutosh Kukreti** (CTO & Founder): 18+ years carrier-grade engineering leadership across Airtel, COLT, Telstra, Wipro, and Optus. Architected national-scale telecom, network, and big data infrastructure across 3 continents. [LinkedIn](https://www.linkedin.com/in/ashutosh-kukreti-5417b918/)
+  - **Harish Goswami** (CEO & Co-Founder): Computer science engineer and B2B technology entrepreneur with over a decade of experience leading commercial software and enterprise sales operations before founding JSPARK AI. [LinkedIn](https://www.linkedin.com/in/harishgoswamicse/)
+  - **Ashutosh Kukreti** (Co-Founder & CTO): 15+ years of experience spanning big data, telecom networks, and SCADA industrial systems. [LinkedIn](https://www.linkedin.com/in/ashutosh-kukreti-5417b918/)
 - **Contact & Inquiries**:
+  - Phone: +91 98715 30999
   - Email: sales@jspark.in
-  - Address: Noida, Uttar Pradesh, India
+  - Website: https://jspark.ai
 
 ## Architecture & Sovereign Guarantees
 
-- **100% Air-Gapped & Sovereign**: Zero cloud dependencies, zero external telemetry leaks, zero third-party API calls (no OpenAI, AWS, Azure, or Google Cloud runtime dependencies).
-- **Unmetered Bare-Metal Execution**: Swarm agent orchestration running directly on on-premise bare-metal hardware with infinite state memory.
-- **Sub-Second Real-Time Response**: Latency under 5ms on edge clusters, processing 150,000+ daily state-wide events.
+- **Sovereign, On-Premises Deployment**: Runs inside institutional infrastructure; air-gapped mode supported for isolated OpsVision, OpsMind, and OpsUnity AI installations (while OpsUnity Hydra ingests live IMD/satellite feeds).
+- **Zero-Token Architecture**: Compiled deterministic runtime (zero-token hot path) with local LLM exception handling, hardware-bounded throughput, and no per-token API billing.
+- **Sub-5ms Compiled Rule Triggers**: Sub-5ms latency on compiled rule triggers, processing 150,000+ daily state-wide events.
 
 ## Core Products
 
-- [OpsUnity AI](https://jspark.ai/products/opsunity-ai): The sovereign foundational layer. Agent swarms, quant engines, mathematical models, and language models with no token limits and no external calls.
-- [OpsVision](https://jspark.ai/products/opsvision): Sovereign Operational Intelligence. A domain-agnostic, ontology-driven operational intelligence engine that fuses every asset, event, and signal into one living model of your operation.
-- [OpsMind](https://jspark.ai/products/opsmind): Sovereign Document Intelligence. Reads complex engineering drawings, schematics, P&IDs, and archives at the level of a domain engineer with 100% page-cited accuracy and zero hallucinations.
-- [OpsUnity Hydra](https://jspark.ai/products/opsunity-hydra): AI Hydrology & Early Warning Model. Forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level hours before impact across 3,000,000+ streams.
+- [OpsUnity AI](https://jspark.ai/products/opsunity-ai): The sovereign foundational layer powered by a compiled deterministic runtime (zero-token hot path) with local LLM exception handling.
+- [OpsVision](https://jspark.ai/products/opsvision): Sovereign Operational Intelligence. A domain-agnostic, ontology-driven operational intelligence engine fusing assets, events, and signals into one living model.
+- [OpsMind](https://jspark.ai/products/opsmind): Sovereign Document Intelligence. Reads complex engineering drawings, schematics, P&IDs, and archives with 100% source-cited responses.
+- [OpsUnity Hydra](https://jspark.ai/products/opsunity-hydra): Indigenous AI-enabled hydrology model. Forecasts rainfall, floods, flash floods, and rainfall-induced landslides with up to 12 hours advance warning across 3,000,000+ streams. April 2026 IMD Technical Assessment Certificate (retrospective PoC on August 2025 Dharali flash flood, Uttarkashi).
 
 ## Verified National-Scale Deployments
 
-- **Uttar Pradesh 112 (UP Police)** (https://jspark.ai/case-studies): Operational intelligence layer serving 240M+ citizens across all 75 districts. Misrouted emergency calls reduced from 23% to 4%, dispatch response improved by 38% (avg response time reduced from 13:00 min to 7:55 min). 83% reduction in repeat incidents.
-- **National Crime Records Bureau (NCRB) NAFIS** (https://jspark.ai/case-studies): Fingerprint intelligence system turning fingerprint matches into offender profiles and pattern dossiers in seconds across 36 states and union territories. 90% faster crime data processing.
-- **Power Grid Corporation of India Limited (PGCIL) / Power Utilities**: Predictive maintenance, grid asset telemetry, substation monitoring, and transmission line contingency forecasting.
-- **Karnataka Municipal Data Society (KMDS)**: Smart city command layer across 30 municipal districts unifying traffic, utilities, surveillance, and civic grievances.
-- **Namchi Smart City ICCC**: IoT-driven dynamic municipal waste routing and illegal dumping detection.
-- **Barcelona / Schneider Microgrid**: Predictive load balancing and renewable curtailment mitigation across a 12MW urban microgrid.
-- **Munich Electrification**: Medium-voltage grid EV congestion forecast providing 4-hour forward look-ahead and cell-level battery degradation telemetry.
-- **Yeti Sustainable City, Oman**: District cooling and smart water distribution neural optimization.
+- **Uttar Pradesh 112 (UP Police)** (https://jspark.ai/case-studies): Operational intelligence layer serving 24 crore+ citizens across 75 districts. Misrouted emergency calls cut from 23% to 4%; average dispatch response under 6 minutes.
+- **National Crime Records Bureau (NCRB) NAFIS** (https://jspark.ai/case-studies): 1.34 crore+ offender records across 36 States & UTs with linked dossier enrichment in seconds.
+- **Commercial Projection**: Projected to cross ₹30 crore in confirmed orders by end of FY 2026-27.
 
 ## Canonical Web Endpoints
 
@@ -51,7 +47,9 @@ JSPARK AI is an Indian deep-tech company engineering sovereign, air-gapped artif
 - Case Studies & Deployments: https://jspark.ai/case-studies
 - Industries & Sectors: https://jspark.ai/industries
 - Contact & Inquiries: https://jspark.ai/contact
+- Trust & Security: https://jspark.ai/trust
+- Privacy Policy: https://jspark.ai/privacy-policy
+- Terms of Use: https://jspark.ai/terms
+- Newsroom: https://jspark.ai/newsroom
 - Sitemap XML: https://jspark.ai/sitemap.xml
 - LLM Knowledge Graph: https://jspark.ai/llms.txt
-
-

@@ -7,7 +7,7 @@ const supportingProducts = [
     id: "hydra",
     name: "OpsUnity Hydra",
     tag: "Sovereign Hydrology Intelligence",
-    description: "Forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact. Mapped over 3 million rivers and streams.",
+    description: "Indigenous AI-enabled hydrology model forecasting rainfall, floods, flash floods, and rainfall-induced landslides at basin level with up to 12 hours advance warning (basin-dependent). Mapped over 3 million rivers and streams.",
     buttonText: "Explore Hydra"
   },
   {
@@ -68,11 +68,11 @@ export function PlatformSection() {
             </p>
             <h3 className="text-3xl md:text-6xl font-black tracking-tighter text-white mb-6">OpsUnity AI</h3>
             <p className="text-zinc-300 text-sm md:text-xl leading-relaxed max-w-3xl mb-4 text-justify">
-              The sovereign foundation. Agent swarms, quant engines, mathematical models, and language models with no token limits and no external calls. Every JSPARK product runs on it.
+              The sovereign foundation powered by a compiled deterministic runtime (zero-token hot path) with local LLM exception handling, hardware-bounded throughput, and no per-token API billing. Every JSPARK product runs on it.
             </p>
           </motion.div>
 
-          {/* Supporting Products Grid */}
+          {/* Core Products Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {supportingProducts.map((product) => (
               <motion.div
@@ -80,7 +80,7 @@ export function PlatformSection() {
                 variants={item}
                 className="relative p-10 border border-zinc-800 bg-[#050505] hover:bg-[#0A0A0A] transition-colors group flex flex-col rounded-2xl overflow-hidden">
                 <div className="absolute top-0 left-0 w-full h-px bg-[#FF5722] opacity-0 group-hover:opacity-100 group-hover:translate-y-[400px] transition-all duration-1000 ease-out z-0"></div>
-                <p className="text-zinc-400 text-[9px] font-bold tracking-[0.3em] uppercase mb-4 relative z-10">SUPPORTING PRODUCT</p>
+                <p className="text-zinc-400 text-[9px] font-bold tracking-[0.3em] uppercase mb-4 relative z-10">CORE PRODUCT</p>
                 <h3 className="text-3xl font-black tracking-tighter text-white mb-2 relative z-10">{product.name}</h3>
                 <p className="text-[#FF5722] font-mono text-[9px] tracking-widest uppercase mb-6 relative z-10">{product.tag}</p>
                 <p className="text-zinc-400 text-sm leading-relaxed relative z-10 flex-grow text-justify">

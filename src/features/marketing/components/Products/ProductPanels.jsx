@@ -7,37 +7,41 @@ import { motion } from "framer-motion";
 const products = [
   {
     id: "opsunity-hydra",
-    eyebrow: "INDIA'S FIRST AI HYDROLOGY MODEL",
+    eyebrow: "INDIGENOUS AI-ENABLED HYDROLOGY MODEL",
     headline: "OpsUnity Hydra",
-    body: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact. The State Sees the Flood Before the River Does.",
-    numbers: ["3M+ streams mapped", "12 hours+ advance warning", "4 hazards, one model", "IMD verified"],
+    statusTag: "Pilot-Ready",
+    body: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level with up to 12 hours advance warning (basin-dependent). April 2026 IMD Technical Assessment Certificate.",
+    numbers: ["3M+ streams mapped", "Up to 12h advance warning", "4 hazards, one model", "IMD Tech Assessment (Apr 2026)"],
     imageFirst: false,
     video: "/assets/opshydra_gif.mp4"
   },
   {
     id: "opsvision",
     eyebrow: "SOVEREIGN OPERATIONAL INTELLIGENCE",
-    headline: "Ops Vision",
+    headline: "OpsVision",
+    statusTag: "Production Deployed",
     body: "One living model of your entire operation, every asset, event, signal, and record fused into a single intelligence picture.",
-    numbers: ["24 Cr citizens protected", "1.34 Cr offender records", "23% to 4% misrouted calls", "38% faster response"],
+    numbers: ["24 Cr+ citizens served", "1.34 Cr+ offender records", "23% to 4% misrouted calls", "< 6 min avg dispatch"],
     imageFirst: true,
     video: "/assets/opsvision.mp4"
   },
   {
     id: "opsmind",
     eyebrow: "SOVEREIGN DOCUMENT INTELLIGENCE",
-    headline: "Ops Mind",
+    headline: "OpsMind",
+    statusTag: "Enterprise Ready",
     body: "It understands engineering drawings too complex for OCR, schematics only a veteran engineer could parse, and archives nobody alive remembers.",
-    numbers: ["90% Faster processing", "Conversational Query", "Contextual Awareness", "100% Source Traced"],
+    numbers: ["Up to 90% faster (benchmark)", "Conversational Query", "Contextual Awareness", "100% Source-Cited"],
     imageFirst: false,
     video: "/assets/opsmind.mp4"
   },
   {
     id: "opsunity-ai",
     eyebrow: "THE SOVEREIGN AI FOUNDATION LAYER",
-    headline: "Ops Unity AI",
-    body: "The AI operating system that powers every JSPARK product.",
-    numbers: ["Zero external calls", "Unlimited queries", "72 Hours to mission-ready", "Hardware Agnostic"],
+    headline: "OpsUnity AI",
+    statusTag: "Production Deployed",
+    body: "The sovereign AI operating system powered by a compiled deterministic runtime (zero-token hot path) with local LLM exception handling.",
+    numbers: ["0 external calls (air-gapped)", "No per-token API billing", "72h guided pilot demo", "Hardware-bounded throughput"],
     imageFirst: true,
     video: "/assets/opsunity.mp4"
   }
@@ -104,7 +108,7 @@ export function ProductPanels() {
 
               <div className="absolute bottom-6 right-6 md:bottom-8 md:right-8 text-right">
                 <p className="font-mono text-[9px] text-zinc-500 tracking-[0.3em] uppercase mb-1">Status</p>
-                <p className="font-mono text-[10px] text-[#FF5722] tracking-[0.2em] uppercase">Active Simulation</p>
+                <p className="font-mono text-[10px] text-[#FF5722] tracking-[0.2em] uppercase">{product.statusTag}</p>
               </div>
 
               {/* Scanline overlay */}

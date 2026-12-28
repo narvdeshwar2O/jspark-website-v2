@@ -37,12 +37,12 @@ export function ClosingCTA() {
           </motion.h2>
 
           <motion.p variants={item} className="text-zinc-400 text-base md:text-lg leading-relaxed max-w-2xl mb-16">
-            Bring us your hardest operation. We will show it to you understood end to end, on your environment, your data, and your threat model. Mission-ready in 72 hours. NDA-first. On-site or in our air-gapped lab.
+            Bring us your hardest operation. Guided pilot demo within 72 hours (NDA-first), on your environment, your data, and your threat model—on-site or in our sovereign lab.
           </motion.p>
 
           {/* Stat pills */}
           <motion.div variants={item} className="flex flex-wrap justify-center gap-6 mb-16 text-[10px] font-mono tracking-widest text-zinc-400 uppercase">
-            {["Mission-ready in 72 hours", "NDA-first", "On-site or air-gapped lab", "Zero cloud dependency"].map((pill, i) =>
+            {["Guided pilot demo in 72 hours", "NDA-first", "On-site or sovereign lab", "Zero external cloud dependency"].map((pill, i) =>
             <div key={i} className="flex items-center gap-2">
                 <span className="w-1 h-1 rounded-full bg-[#FF5722]"></span>
                 {pill}
