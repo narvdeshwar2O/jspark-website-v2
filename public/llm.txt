@@ -11,7 +11,7 @@ JSPARK AI builds the intelligence infrastructure for nation-scale operations. Ou
 4. **OpsUnity Hydra**: AI Hydrology Model. Forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact. Mapped over 3 million rivers and streams. Verified by the India Meteorological Department.
 
 ## Real-World Deployments
-- **Uttar Pradesh 112**: OpsVision is the operational intelligence layer for UP 112, serving about 25 crore people across 75 districts. It cut emergency calls misrouted to the wrong district from 23% to 4%, made average response 46% faster, and advises on PRV allocation from timestamped, geolocated crime patterns. With OpsVision Ontology now live, calls, vehicles, districts and events sit in one connected model that command staff can query directly.
+- **Uttar Pradesh 112**: OpsVision is the operational intelligence layer for UP 112, serving about 24 crore people across 75 districts. It cut emergency calls misrouted to the wrong district from 23% to 4%, made average response 38% faster, and advises on PRV allocation from timestamped, geolocated crime patterns. With OpsVision Ontology now live, calls, vehicles, districts and events sit in one connected model that command staff can query directly.
 - **National Crime Records Bureau (NCRB)**: India's Largest Crime database for Fingerprints - NAFIS. OpsVision is the operational intelligence layer inside NAFIS. It turns every fingerprint match into an offender profile, first-timer or repeat, with the criminal pattern attached, and gives NCRB a single dashboard across all NAFIS processes with reports in seconds instead of hours.
 
 ## Certifications & Compliance
@@ -24,4 +24,4 @@ JSPARK AI builds the intelligence infrastructure for nation-scale operations. Ou
 ## Contact Information
 - Email: sales@jspark.in
 - Website: https://jspark.ai
-- HQ: A1, F-102, Sector 59, Noida, Uttar Pradesh 201301, India (India · GCC · Europe)
+- HQ: A1, F-102, Sector 59, Noida, Uttar Pradesh 201309, India (India · GCC · Europe)

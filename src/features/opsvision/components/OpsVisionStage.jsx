@@ -173,7 +173,7 @@ export default function OpsVisionStage({ registerEl }) {
                   <span className="text-[10px] font-mono tracking-wider text-zinc-400 uppercase font-semibold">NAFIS · NCRB</span>
                   <span className="text-[9px] font-mono text-emerald-400 font-bold px-1 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">LIVE</span>
                 </div>
-                <div className="text-2xl font-black text-white font-mono leading-none tracking-tight">10 M+</div>
+                <div className="text-2xl font-black text-white font-mono leading-none tracking-tight">1.34 Cr+</div>
                 <div className="text-[10px] font-mono text-zinc-400 mt-1">fingerprint profiles</div>
                 <div className="mt-2 pt-2 border-t border-white/[0.06] flex flex-col gap-1 text-[9px] font-mono text-zinc-500">
                   <div className="flex justify-between"><span>Response Time:</span> <span className="text-zinc-300 font-bold">&lt; 5 sec</span></div>
@@ -214,7 +214,7 @@ export default function OpsVisionStage({ registerEl }) {
               </div>
               <div className="truncate flex items-center justify-between">
                 <div><span className="text-[#FF5722]">14:35</span> · NAFIS FINGERPRINT MATCHED</div>
-                <span className="text-[9px] text-emerald-400">1 CR DB</span>
+                <span className="text-[9px] text-emerald-400">1.34 CR DB</span>
               </div>
               <div className="truncate flex items-center justify-between">
                 <div><span className="text-[#FF5722]">14:42</span> · HOTSPOT PREDICTIVE ROUTED</div>

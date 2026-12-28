@@ -61,7 +61,7 @@ export const detailedProducts = [
     ],
     stats: [
       { value: "24 CR+", label: "CITIZENS COVERAGE", color: "black" },
-      { value: "1 CR+", label: "OFFENDER RECORDS", color: "orange" },
+      { value: "1.34 CR+", label: "OFFENDER RECORDS", color: "orange" },
       { value: "Sovereignty", label: "0 EXTERNAL CALLS, EVER", color: "black" },
       { value: "23% → 4%", label: "MISROUTED EMERGENCY CALLS", color: "orange" },
     ]

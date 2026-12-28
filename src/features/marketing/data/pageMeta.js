@@ -8,7 +8,7 @@ export const PAGE_META = {
     summary: `JSPARK AI is an Indian deep-tech enterprise building sovereign, air-gapped AI operating systems for mission-critical operations. Deployed at national scale for Homeland Security, Emergency Response (UP 112 across 75 districts), Disaster Management, Power Utilities, and Defence. Zero cloud dependencies, zero external data leakage, and unmetered bare-metal execution.`,
     highlights: [
       'OpsUnity AI: The sovereign foundation with autonomous agent swarms, mathematical models, and unmetered local execution.',
-      'OpsVision: Sovereign operational intelligence engine fusing events, assets, and signals into a unified ontology (UP 112 46% faster dispatch, 240M+ citizens).',
+      'OpsVision: Sovereign operational intelligence engine fusing events, assets, and signals into a unified ontology (UP 112 38% faster dispatch, 240M+ citizens).',
       'OpsMind: Sovereign document intelligence parsing CAD drawings, schematics, and P&IDs with 100% cited accuracy and zero hallucinations (NCRB NAFIS, DRDO DESIDOC, L&T Dubai).',
       'OpsUnity Hydra: India\'s first AI hydrology model mapping 3,000,000+ streams with 12+ hours advance flood and landslide warnings.'
     ],
@@ -46,7 +46,7 @@ export const PAGE_META = {
     description: 'OpsVision fuses every asset, event and signal into one living ontology of your operation. Deployed in UP 112 emergency response and NCRB NAFIS.',
     canonical: 'https://jspark.ai/products/opsvision',
     heading: 'OpsVision: Sovereign Operational Intelligence',
-    summary: `OpsVision is an ontology-driven operational intelligence engine deployed at national scale. It serves 240M+ citizens across Uttar Pradesh's 75 districts for UP 112, reducing misrouted calls from 23% to 4% and speeding dispatch response times by 46% (avg 7:55 min). At NCRB NAFIS, it analyzes criminal fingerprints and generates multi-state offender dossiers in 5 seconds.`,
+    summary: `OpsVision is an ontology-driven operational intelligence engine deployed at national scale. It serves 240M+ citizens across Uttar Pradesh's 75 districts for UP 112, reducing misrouted calls from 23% to 4% and speeding dispatch response times by 38% (avg 7:55 min). At NCRB NAFIS, it analyzes criminal fingerprints and generates multi-state offender dossiers in 5 seconds.`,
     highlights: [
       'National Scale: Powering Uttar Pradesh 112 across 75 districts and 240M+ residents.',
       'Crime Intelligence: Ingests 1.34 Cr records in NCRB NAFIS across 36 states and UTs.',

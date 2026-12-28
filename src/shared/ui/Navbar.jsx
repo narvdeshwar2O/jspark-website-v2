@@ -57,7 +57,7 @@ export function Navbar() {
         </div>
 
         {/* Center: Desktop Links */}
-        <nav className="hidden md:flex items-center gap-2 text-[10px] font-bold tracking-[0.2em] uppercase text-zinc-200">
+        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-2 text-[10px] font-bold tracking-[0.2em] uppercase text-zinc-200">
           {navLinks.map((link) => {
             const isActive = link.href === "/" ? pathname === "/" : pathname === link.href || pathname.startsWith(`${link.href}/`);
             return (
@@ -96,9 +96,12 @@ export function Navbar() {
 
           {/* Mobile Hamburger Button */}
           <button
+            type="button"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className="md:hidden flex flex-col items-center justify-center w-10 h-10 gap-1.5 relative z-30 focus:outline-none"
             aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-nav-menu"
           >
             <motion.span
               animate={isMobileMenuOpen ? { rotate: 45, y: 8 } : { rotate: 0, y: 0 }}
@@ -120,13 +123,14 @@ export function Navbar() {
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
+            id="mobile-nav-menu"
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
             className="md:hidden relative z-10 w-full overflow-hidden bg-[#050505]/95 backdrop-blur-md border-x border-b border-zinc-800 shadow-2xl"
           >
-            <nav className="flex flex-col pt-2 pb-6 px-4 gap-2">
+            <nav aria-label="Mobile navigation" className="flex flex-col pt-2 pb-6 px-4 gap-2">
               {navLinks.map((link, i) => {
                 const isActive = link.href === "/" ? pathname === "/" : pathname === link.href || pathname.startsWith(`${link.href}/`);
                 return (

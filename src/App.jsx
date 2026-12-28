@@ -31,20 +31,25 @@ const routes = [
 
 function SmoothScroll({ children }) {
   useEffect(() => {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return;
+
     const lenis = new Lenis({
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       syncTouch: true,
     });
 
+    let rafId;
     function raf(time) {
       lenis.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
 
-    requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
     return () => {
+      cancelAnimationFrame(rafId);
       lenis.destroy();
     };
   }, []);
@@ -118,16 +123,18 @@ function AppLayout() {
     /^\/products\/[a-zA-Z0-9_-]+$/.test(location.pathname);
 
   return (
-    <main className="bg-black text-white font-sans selection:bg-[#FF5722] selection:text-white">
+    <div className="bg-black text-white font-sans selection:bg-[#FF5722] selection:text-white">
       {isKnownRoute && <Navbar />}
       {isKnownRoute && <LoadGate />}
 
-      <Suspense fallback={<RouteLoader />}>
-        <AnimatedRoutes />
-      </Suspense>
+      <main>
+        <Suspense fallback={<RouteLoader />}>
+          <AnimatedRoutes />
+        </Suspense>
+      </main>
 
       {isKnownRoute && <Footer />}
-    </main>
+    </div>
   );
 }
 
