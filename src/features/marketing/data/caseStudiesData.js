@@ -3,11 +3,11 @@ export const detailedCaseStudies = [
     id: "up-112",
     num: "01",
     client: "Uttar Pradesh 112 (UP Police)",
-    domain: "Emergency Response System",
-    headline: "Reducing Emergency Response from ~13 Min to 7:55 Min Across 75 Districts",
-    product: "OpsUnity AI + OpsVision",
+    domain: "Live Client · Emergency Response System",
+    headline: "Bringing Average Emergency Dispatch Response Under 6 Minutes Across 75 Districts",
+    product: "OpsVision",
     modules: "OpsVision, Low-Code Workflow Engine, PRV Telemetry",
-    summary: "OpsUnity + Vision was deployed at UP 112 (UP Police) to unify data intelligence, AI-based advisories, command, monitor district performance, and optimize response operations with low-code workflows and decision intelligence.",
+    summary: "OpsVision was deployed at UP 112 (UP Police) to unify data intelligence, AI-based advisories, command, monitor district performance, and optimize response operations with low-code workflows and decision intelligence.",
     problems: [
       "Average PRV response time was ~13 minutes, varying significantly across districts.",
       "No unified visibility to compare performance of districts, operators, or PRVs.",
@@ -28,20 +28,20 @@ export const detailedCaseStudies = [
       }
     ],
     kpis: [
-      { kpi: "PRV Response Time", before: "13:00 min", after: "7:55 min", improvement: "38% faster" },
-      { kpi: "Repeat Incidents", before: "High across districts", after: "Reduced", improvement: "83% reduction" },
+      { kpi: "Average Dispatch Response", before: "Manual, varied by district", after: "Under 6 minutes", improvement: "Standardized across 75 districts" },
+      { kpi: "Misrouted Emergency Calls", before: "23%", after: "4%", improvement: "82.6% (~83%) reduction" },
       { kpi: "ROIP Communication Load", before: "High (manual back-and-forth)", after: "Streamlined", improvement: "75% reduction" },
       { kpi: "Citizen Grievances", before: "Frequent escalations", after: "Controlled", improvement: "71% reduction" }
     ],
-    highlightMetric: "7:55 MIN AVG RESPONSE",
-    keyTakeaway: "We reduced UP112's emergency response time from 13 minutes to 7:55 across the state, improved coordination efficiency, and standardized SOP execution using our AI-powered Command Operating System."
+    highlightMetric: "UNDER 6 MIN AVG DISPATCH",
+    keyTakeaway: "We brought UP 112's average dispatch response under 6 minutes across 75 districts serving 24 crore+ citizens, cutting misrouted emergency calls from 23% to 4%."
   },
   {
     id: "ncrb-nafis",
     num: "02",
     client: "National Crime Records Bureau (NCRB)",
-    domain: "Homeland Security & Crime Intelligence",
-    headline: "Unifying 1.34 Cr+ Fingerprint Profiles & Accelerating Cross-State Offender Trace",
+    domain: "Live Client · Homeland Security & Crime Intelligence",
+    headline: "Unifying 1.34 Crore+ Offender Records Across 36 States & UTs",
     product: "OpsVision",
     modules: "Ten-Print, Chance-Print, MESA Correlator, Crime Graph",
     summary: "OpsMind + Vision Crime Intelligence Layer was deployed at NCRB to unify state-wise crime data at national scale as well as sensitive fingerprint datasets (Ten-Print, Chance-Print, and MESA) with real-time match efficiency scoring and cross-state linkage detection.",
@@ -82,7 +82,7 @@ export const detailedCaseStudies = [
     id: "kmds-smart-cities",
     num: "03",
     client: "Karnataka Municipal Data Society (KMDS)",
-    domain: "Smart City & Critical Infrastructure",
+    domain: "Reference Architecture · Smart City & Critical Infrastructure",
     headline: "Unified Inter-Department Command Across Environmental, Traffic & Utility Grids",
     product: "OpsVision",
     modules: "ICCC Command Stack, Shared Data Lake, Incident Workflow Engine",
@@ -117,14 +117,14 @@ export const detailedCaseStudies = [
       { kpi: "Cross-Department Coordination Time", before: "High (manual intercom/phone)", after: "Real-time joint dashboards", improvement: "Significant overhead reduction" },
       { kpi: "SLA Compliance", before: "Frequently breached", after: "Improved consistency", improvement: "Stronger municipal accountability" }
     ],
-    highlightMetric: "100% INTER-AGENCY SYNC",
+    highlightMetric: "UNIFIED INTER-AGENCY COMMAND",
     keyTakeaway: "We unified city operations across KMDS Smart Cities, shifting governance from reactive complaints to proactive, data-driven urban command and coordination."
   },
   {
     id: "namchi-smart-city",
     num: "04",
     client: "Namchi Smart City",
-    domain: "Smart Waste Management Platform",
+    domain: "Reference Architecture · Smart Waste Management Platform",
     headline: "IoT-Driven Dynamic Routing & Real-Time Bin Telemetry",
     product: "OpsVision IoT Command Platform",
     modules: "Smart Bin Telemetry, GPS Fleet Routing, Illegal Dumping Detection",
@@ -165,7 +165,7 @@ export const detailedCaseStudies = [
     id: "barcelona-schneider",
     num: "05",
     client: "Barcelona Smart City – Schneider Electric",
-    domain: "Urban Infrastructure & Cross-System SCADA",
+    domain: "Reference Architecture · Urban Infrastructure & Cross-System SCADA",
     headline: "Unified City Command Integrating SCADA, Traffic & Citizen Modules",
     product: "OpsVision ICCC Layer",
     modules: "ICCC Command Layer, Data & Event Integration Bus, Multi-Agency Console",
@@ -206,7 +206,7 @@ export const detailedCaseStudies = [
     id: "munich-electrification",
     num: "06",
     client: "Munich Electrification Germany",
-    domain: "IoT & EV Fleet Infrastructure",
+    domain: "Reference Architecture · IoT & EV Fleet Infrastructure",
     headline: "Cell-Level Battery Telemetry & Remote OTA Firmware Control",
     product: "OpsUnity AI + OpsVision",
     modules: "Cell-Level Telemetry Layer, OTA Distribution Engine, Fleet Health Dashboard",
@@ -237,7 +237,7 @@ export const detailedCaseStudies = [
     kpis: [
       { kpi: "Battery Fault Detection Lead Time", before: "Detected post-symptom", after: "Predicted 7–21 days earlier", improvement: "Proactive maintenance enabled" },
       { kpi: "Pack Downtime / Off-Road Time", before: "6–14 hours avg/incident", after: "2–6 hours", improvement: "45–65% reduction" },
-      { kpi: "Firmware Update Deployment Effort", before: "Physical technician required", after: "100% remote OTA rollout", improvement: "Eliminated field servicing" },
+      { kpi: "Firmware Update Deployment Effort", before: "Physical technician required", after: "Remote OTA rollout", improvement: "Reduced field servicing" },
       { kpi: "Fleet Reliability (MTBF)", before: "Baseline fleet averages", after: "+18% to +32% improvement", improvement: "Higher operational uptime" },
       { kpi: "Premature Battery Replacement", before: "Occasional avoidable replacements", after: "Reduced by 25–40%", improvement: "Substantial cost & lifecycle savings" }
     ],

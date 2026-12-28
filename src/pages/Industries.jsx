@@ -5,37 +5,37 @@ import { IndustryBlock } from '../features/marketing/components/Industries/Indus
 const industryData = [
   {
     id: "defence",
-    title: "Defence & Security",
-    products: "OPSMIND, OPSUNITY AI",
-    body: "Air-gapped intelligence for military and defence operations. Total operational security with no external dependencies.",
-    whatYouGet: ["Real-time threat detection", "Secure communication", "Strategic forecasting"],
+    title: "Defence & Security (Target / Pilot)",
+    products: "OPSVISION, OPSMIND, OPSUNITY HYDRA, OPSUNITY AI",
+    body: "Sovereign, on-premises intelligence for military and defence operations with air-gapped mode supported for isolated installations.",
+    whatYouGet: ["Real-time threat detection", "Secure on-premises reasoning", "Strategic terrain & hydrology forecasting"],
 
     reverse: false
   },
   {
     id: "homeland-security",
-    title: "Homeland Security",
-    products: "OPSVISION, OPSUNITY AI",
-    body: "Total operational comprehension fusing intelligence and response. Air-gapped intelligence for security operations with zero external dependencies.",
-    whatYouGet: ["Offender Intelligence", "Response Optimisation", "Multi-Source Surveillance"],
+    title: "Homeland Security (Live)",
+    products: "OPSVISION, OPSMIND, OPSUNITY AI",
+    body: "Total operational comprehension fusing intelligence and response. Live across UP 112 (75 districts) and NCRB NAFIS (36 States & UTs).",
+    whatYouGet: ["Offender Intelligence", "Response Optimisation (< 6 min)", "Multi-Source Surveillance"],
 
     reverse: true
   },
   {
     id: "disaster-management",
-    title: "Disaster Management",
+    title: "Disaster Management (Pilot-Ready · IMD Tech Assessment)",
     products: "OPSUNITY HYDRA, OPSUNITY AI",
-    body: "The state sees the flood before the river does. Basin-level forecasting for rainfall, floods, and landslides, hours before impact.",
-    whatYouGet: ["12 hours+ advance warning", "Basin-level forecasting", "Resource pre-positioning"],
+    body: "The state sees the flood before the river does. Basin-level forecasting for rainfall, floods, and landslides, up to 12 hours ahead.",
+    whatYouGet: ["Up to 12 hours advance warning", "Basin-level forecasting", "Resource pre-positioning"],
 
     reverse: false
   },
   {
     id: "critical-infrastructure",
-    title: "Critical Infrastructure & Energy Systems",
+    title: "Critical Infrastructure & Energy Systems (Target / Pilot)",
     products: "OPSVISION, OPSMIND",
-    body: "OpsVision and OpsMind for power, water, transport, and telecom.",
-    whatYouGet: ["Outage forecasting", "Demand balancing", "Archive digitization"],
+    body: "OpsVision and OpsMind for power utilities, water, transport, and telecom—flagging AT&C losses and digitizing engineering archives.",
+    whatYouGet: ["Outage forecasting", "AT&C loss flagging", "Archive digitization"],
 
     reverse: true
   }

@@ -65,10 +65,10 @@ export function ContactLayout() {
   };
 
   const steps = [
-  "A founder replies within 1 working day.",
-  "We sign an NDA and agree the scope of the demonstration.",
+  "NDA-first call within 24 hours.",
+  "We sign an NDA and agree the scope of the sandbox demonstration.",
   "You bring your data, your environment, and your threat model. We bring the operating system.",
-  "Within 72 hours you see your operation understood end to end."];
+  "Within 72 hours you see your sandbox demo running end to end."];
 
 
   return (
@@ -118,6 +118,7 @@ export function ContactLayout() {
                     <option>Disaster Management</option>
                     <option>Critical Infrastructure and Energy</option>
                     <option>Defence</option>
+                    <option>Document Intelligence (OpsMind)</option>
                     <option>Smart City</option>
                     <option>Other</option>
                   </select>
@@ -132,7 +133,7 @@ export function ContactLayout() {
                   Request a Demonstration
                 </button>
                 <p className="text-zinc-600 font-mono text-[9px] text-center tracking-widest uppercase mt-2">
-                  We respond within 1 working day. Every conversation begins under NDA.
+                  NDA-first call in 24h; sandbox demo in 72h.
                 </p>
               </form>
             </motion.div>
@@ -159,8 +160,9 @@ export function ContactLayout() {
                   <MapPin className="w-4 h-4 text-[#FF5722] shrink-0 mt-0.5" />
                   <span>
                     JSPARK AI Private Limited<br />
-                    A1, F-102, Sector 59<br />
-                    Noida, Uttar Pradesh 201309, India
+                    A-1, F-102A, Sector-59<br />
+                    Noida, Gautam Buddha Nagar<br />
+                    Uttar Pradesh 201301, India
                   </span>
                 </div>
                 <p className="text-[#FF5722] text-[10px] tracking-widest uppercase mt-2">India &middot; GCC &middot; Europe</p>

@@ -29,7 +29,7 @@ export function ProductsCTA() {
           </motion.h2>
 
           <motion.p variants={item} className="text-zinc-400 text-base md:text-lg leading-relaxed max-w-2xl mb-12">
-            One demonstration, on your environment, your data, and your threat model. NDA-first. On-site or in our air-gapped lab.
+            One demonstration, on your environment, your data, and your threat model. NDA-first. On-site or in our sovereign lab.
           </motion.p>
 
           <motion.div variants={item}>

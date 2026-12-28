@@ -24,18 +24,18 @@ const PIPELINES = {
       { id: "sat", name: "Satellite & Radar AWS", icon: Radio, metric: "3M+ Streams", status: "INGESTING" },
       { id: "dem", name: "Topography & DEM Grid", icon: Layers, metric: "Point Elevation", status: "CORRELATING" },
       { id: "ai", name: "Hydra AI Prediction Engine", icon: Cpu, metric: "Basin Risk Model", status: "COMPUTING" },
-      { id: "alert", name: "DM & SDMA Early Warning", icon: ShieldAlert, metric: "< 12h Lead Time", status: "DISPATCHED" },
+      { id: "alert", name: "DM & SDMA Early Warning", icon: ShieldAlert, metric: "Up to 12h Advance", status: "DISPATCHED" },
     ],
     liveLogs: [
-      "14:05:02 · Alaknanda basin satellite precipitation stream acquired",
-      "14:12:18 · 3M streams topological runoff model verified",
-      "14:20:45 · Catchment discharge threshold: 2,140 m³/s forecast",
-      "14:31:10 · Chamoli DM & SDMA Uttarakhand early warning dispatched",
-      "14:35:00 · Automatic broadcast triggers sirens & NDRF Battalion 15"
+      "Illustrative · Alaknanda basin satellite precipitation stream acquired",
+      "Illustrative · 3M streams topological runoff model verified",
+      "Illustrative · Catchment discharge threshold: 2,140 m³/s forecast",
+      "Illustrative · Chamoli DM & SDMA Uttarakhand early warning dispatched",
+      "Illustrative · Alert gateway triggers sirens & NDRF Battalion 15"
     ],
     stats: [
       { label: "Basin Streams", val: "3,000,000+" },
-      { label: "Advance Warning", val: "12 Hours+" },
+      { label: "Advance Warning", val: "Up to 12h" },
       { label: "Precision", val: "Point-Level" }
     ]
   },
@@ -45,61 +45,61 @@ const PIPELINES = {
       { id: "tele", name: "Dial 112 / CAD / IoT", icon: Database, metric: "150K Daily Events", status: "STREAMING" },
       { id: "fuse", name: "Entity Ontology Graph", icon: Network, metric: "Cross-District Link", status: "SYNCHRONIZED" },
       { id: "pred", name: "Pattern Reasoning Engine", icon: Cpu, metric: "Offender Dossier", status: "ANALYZING" },
-      { id: "act", name: "Unit Telemetry & Dispatch", icon: Zap, metric: "38% Faster Response", status: "ACTIVE" },
+      { id: "act", name: "Unit Telemetry & Dispatch", icon: Zap, metric: "< 6 min Dispatch", status: "ACTIVE" },
     ],
     liveLogs: [
-      "15:02:11 · Dial 112 emergency call event ingested at state intake",
-      "15:02:12 · Caller distress vector mapped to geo-cadastral node",
-      "15:02:14 · NAFIS fingerprint match correlates cross-state history",
-      "15:02:17 · Closest PRV unit (UP-32-112) allocated & optimal route pushed",
-      "15:02:19 · Command centre situational picture refreshed (75/75 dist)"
+      "Illustrative · Dial 112 emergency call event ingested at state intake",
+      "Illustrative · Caller distress vector mapped to geo-cadastral node",
+      "Illustrative · NAFIS fingerprint match correlates cross-state history",
+      "Illustrative · Closest PRV unit (UP-32-112) allocated & optimal route pushed",
+      "Illustrative · Command centre situational picture refreshed (75/75 dist)"
     ],
     stats: [
-      { label: "Citizens Protected", val: "240M+" },
-      { label: "Dispatch Response", val: "7:55 min" },
+      { label: "Citizens Served", val: "24 Cr+" },
+      { label: "Dispatch Response", val: "< 6 min" },
       { label: "Misrouted Calls", val: "4% (-83%)" }
     ]
   },
   "opsmind": {
     badge: "SOVEREIGN BLUEPRINT REASONING",
     nodes: [
-      { id: "scan", name: "Engineering Drawings & Manuals", icon: FileText, metric: "Multi-Modal Scan", status: "PARSING" },
+      { id: "scan", name: "Engineering Drawings & Manuals", icon: FileText, metric: "Multi-Modal Index", status: "PARSING" },
       { id: "vec", name: "Spatial Symbol Vectorizer", icon: Layers, metric: "P&IDs / Schematics", status: "EXTRACTING" },
-      { id: "rag", name: "Domain Engineering LLM", icon: Cpu, metric: "Air-Gapped Sovereign", status: "INFERRING" },
-      { id: "cite", name: "Source-Traced Engineering Query", icon: CheckCircle2, metric: "100% Page Cited", status: "VERIFIED" },
+      { id: "rag", name: "Domain Engineering LLM", icon: Cpu, metric: "Sovereign On-Prem", status: "INFERRING" },
+      { id: "cite", name: "Coordinate-Cited Query", icon: CheckCircle2, metric: "100% Source-Cited", status: "VERIFIED" },
     ],
     liveLogs: [
-      "10:14:00 · Ingested 1,400 multi-layer CAD blueprints & P&ID scans",
-      "10:14:04 · Extracted component tolerances, symbols & revision history",
-      "10:14:06 · Engineering query parsed: 'Verify turbine valve pressure limit'",
-      "10:14:07 · Verified against standard: 450 bar threshold flagged on pg. 84",
-      "10:14:08 · Output verified with exact drawing coordinates & sheet revision"
+      "Illustrative · Ingested 1,400 multi-layer CAD blueprints & P&ID scans",
+      "Illustrative · Extracted component tolerances, symbols & revision history",
+      "Illustrative · Engineering query parsed: 'Verify turbine valve pressure limit'",
+      "Illustrative · Verified against standard: 450 bar threshold flagged on pg. 84",
+      "Illustrative · Output verified with exact drawing coordinates & sheet revision"
     ],
     stats: [
-      { label: "Processing Speed", val: "90% Faster" },
-      { label: "Hallucination Rate", val: "0.0% (Cited)" },
-      { label: "Air-Gapped Mode", val: "100% On-Prem" }
+      { label: "Benchmark Speedup", val: "90% Faster" },
+      { label: "Citation Coverage", val: "100% Source-Cited" },
+      { label: "Deployment Mode", val: "On-Prem / Air-Gap" }
     ]
   },
   "opsunity-ai": {
-    badge: "AGENT SWARM ORCHESTRATION",
+    badge: "COMPILED DETERMINISTIC RUNTIME",
     nodes: [
-      { id: "bare", name: "Bare-Metal Nodes", icon: Database, metric: "Zero Cloud Calls", status: "ONLINE" },
-      { id: "swrm", name: "Autonomous Specialist Swarm", icon: Network, metric: "Self-Verifying Tasks", status: "EXECUTING" },
-      { id: "mem", name: "Operational State Memory", icon: Cpu, metric: "Infinite Depth", status: "FUSED" },
-      { id: "exec", name: "Real-Time Action Triggers", icon: Zap, metric: "Mission Critical", status: "LATENCY < 5ms" },
+      { id: "bare", name: "Bare-Metal Nodes", icon: Database, metric: "On-Prem / Air-Gap", status: "ONLINE" },
+      { id: "swrm", name: "Compiled Rule Engine", icon: Network, metric: "Zero-Token Hot Path", status: "EXECUTING" },
+      { id: "mem", name: "Local LLM Exception Layer", icon: Cpu, metric: "Hardware-Bounded", status: "FUSED" },
+      { id: "exec", name: "Compiled Rule Triggers", icon: Zap, metric: "Latency < 5ms", status: "ACTIVE" },
     ],
     liveLogs: [
-      "09:30:00 · Bare-metal air-gapped node cluster verified healthy",
-      "09:30:02 · Agent Swarm allocated to multi-agency surveillance stream",
-      "09:30:04 · Cross-sensor correlation detected grid load spike (+18%)",
-      "09:30:06 · Autonomous corrective dispatch command submitted to field SCADA",
-      "09:30:07 · Closed-loop operational verification complete: zero data leakage"
+      "Illustrative · Bare-metal on-premises node cluster verified healthy",
+      "Illustrative · Zero-token deterministic hot path processing telemetry stream",
+      "Illustrative · Cross-sensor correlation detected grid load spike (+18%)",
+      "Illustrative · Local LLM exception handler invoked for anomaly triage",
+      "Illustrative · Closed-loop verification complete: 0 external calls in air-gapped mode"
     ],
     stats: [
-      { label: "Token Limits", val: "None / Unmetered" },
-      { label: "External Calls", val: "0 (Zero Cloud)" },
-      { label: "Deployment Time", val: "72 Hours" }
+      { label: "API Billing", val: "No Per-Token Fees" },
+      { label: "Air-Gapped Mode", val: "0 External Calls" },
+      { label: "Guided Pilot Demo", val: "72 Hours (NDA)" }
     ]
   }
 };

@@ -3,10 +3,10 @@
 import { motion } from "framer-motion";
 
 const pillars = [
-{ num: "01", title: "Sovereignty", sub: "Air-gapped by design", body: "Zero external dependencies. Runs fully offline on your hardware with military-grade cryptographic controls and full audit integrity." },
-{ num: "02", title: "Intelligence", sub: "Unmetered, unlimited", body: "Purpose-built engines for real-time mission-critical decisions and forecasting. No token limits, no external calls, no ceiling on reasoning depth." },
+{ num: "01", title: "Sovereignty", sub: "On-premises by design", body: "Sovereign, on-premises deployment on your hardware with military-grade cryptographic controls and air-gapped mode supported for isolated installations." },
+{ num: "02", title: "Intelligence", sub: "Zero-token deterministic runtime", body: "Compiled deterministic runtime (zero-token hot path) with local LLM exception handling, hardware-bounded throughput, and no per-token API billing." },
 { num: "03", title: "Compliance", sub: "4 certifications, 100% sovereign", body: "ISO/IEC 42001, ISO 27001, ISO 9001, and CMMI Level 3. Designed, built, and deployed in India." },
-{ num: "04", title: "Scale", sub: "Proven at national level", body: "Live across 75 districts and 36 states and Union Territories. Built for nations, deployed for nations." }];
+{ num: "04", title: "Scale", sub: "Proven at national level", body: "Live across 75 districts (UP 112) and 36 States & UTs (NCRB NAFIS). Built for mission-critical public infrastructure." }];
 
 
 export function AboutPillars() {

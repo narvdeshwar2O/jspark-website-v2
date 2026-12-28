@@ -4,13 +4,13 @@ import { motion } from "framer-motion";
 import { useEffect, useState, useRef } from "react";
 
 const stats = [
-{ value: "24 Cr", label: "Citizens protected under World's largest emergency response system.", tag: "SYS.01" },
-{ value: "1.34 Cr", label: "Fingerprint records contained within the National Automated Fingerprint Identification System (NAFIS).", tag: "SYS.02" },
-{ value: "3M+", label: "Rivers and streams mapped by India's first AI hydrology model", tag: "SYS.03" },
+{ value: "24 Cr+", label: "Citizens served under the world's largest emergency response system.", tag: "SYS.01" },
+{ value: "1.34 Cr+", label: "Offender records unified within the National Automated Fingerprint Identification System (NAFIS).", tag: "SYS.02" },
+{ value: "3M+", label: "Rivers and streams mapped by our indigenous AI-enabled hydrology model.", tag: "SYS.03" },
 { value: "23% > 4%", label: "Misrouted emergency calls, corrected at intake", tag: "SYS.04" },
 { value: "5 sec", label: "National crime pattern generation, down from 10 hours", tag: "SYS.05" },
 
-{ value: "0", label: "External calls, cloud dependencies, or token limits", tag: "SYS.06" }];
+{ value: "0", label: "External API calls in air-gapped deployments", tag: "SYS.06" }];
 
 
 function ScrambleText({ text, isHovered }) {

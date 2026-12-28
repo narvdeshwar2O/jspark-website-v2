@@ -167,7 +167,9 @@ export default function ProductDetail() {
                   </h3>
                 </div>
                 <p className="text-zinc-500 font-mono text-xs max-w-sm">
-                  Autonomous loop from sovereign edge ingestion to sub-second action dispatch.
+                  {product.id === 'opsmind'
+                    ? 'Multi-modal document indexing with coordinate-cited answers.'
+                    : 'Sovereign operational architecture engineered for verifiable execution.'}
                 </p>
               </div>
 
@@ -226,10 +228,10 @@ export default function ProductDetail() {
           <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-20"></div>
           <h2 className="text-3xl md:text-5xl font-black tracking-tighter text-white mb-6 relative z-10">Deploy {product.name}</h2>
           <p className="text-zinc-300 max-w-2xl mx-auto mb-10 relative z-10 text-lg">
-            Integrate sovereign, air-gapped intelligence into your operational workflow today.
+            Integrate sovereign, on-premises intelligence into your operational workflow today.
           </p>
-          <a href="/apply" className="relative z-10 inline-flex items-center justify-center px-8 py-4 bg-[#FF5722] hover:bg-[#E64A19] text-white font-mono text-[11px] tracking-[0.2em] uppercase font-bold transition-all shadow-[0_0_20px_rgba(255,87,34,0.4)] hover:shadow-[0_0_30px_rgba(255,87,34,0.6)] rounded">
-            Apply
+          <a href="/contact" className="relative z-10 inline-flex items-center justify-center px-8 py-4 bg-[#FF5722] hover:bg-[#E64A19] text-white font-mono text-[11px] tracking-[0.2em] uppercase font-bold transition-all shadow-[0_0_20px_rgba(255,87,34,0.4)] hover:shadow-[0_0_30px_rgba(255,87,34,0.6)] rounded">
+            Request a Demo
           </a>
         </motion.div>
       </div>

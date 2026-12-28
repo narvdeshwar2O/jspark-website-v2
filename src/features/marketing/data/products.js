@@ -1,16 +1,16 @@
 export const detailedProducts = [
   {
     id: "opsunity-hydra",
-    eyebrow: "INDIA'S FIRST AI HYDROLOGY MODEL",
+    eyebrow: "INDIGENOUS AI-ENABLED HYDROLOGY MODEL",
     name: "OpsUnity Hydra",
-    shortBody: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact.",
-    body: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level, hours before impact. It has mapped over 3 million rivers and streams to trace where every drop of rain lands and where it flows. Forecast outcomes verified by the India Meteorological Department. Fully air-gapped, built for the state that must act before the water arrives.",
+    shortBody: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level with up to 12 hours advance warning (basin-dependent).",
+    body: "Hydra forecasts rainfall, floods, flash floods, and rainfall-induced landslides at basin level with up to 12 hours advance warning (basin-dependent). It has mapped over 3 million rivers and streams to trace where every drop of rain lands and where it flows. April 2026 IMD Technical Assessment Certificate (retrospective PoC on the August 2025 Dharali flash flood, Uttarkashi). Sovereign on-premises core separated from agency alert gateways (SMS/CAP).",
     whatItDoes: [
       { title: "Point-Level Rainfall Forecasting", desc: "Predicts rain where it falls, not where the nearest station sits" },
       { title: "Flood and Flash-Flood Prediction", desc: "Basin-level warnings hours ahead of impact" },
       { title: "Landslide Early Warning", desc: "Rainfall-induced slope failure flagged before the hillside moves" },
       { title: "3 Million+ Streams Mapped", desc: "Every stream traced from catchment to confluence" },
-      { title: "Sovereign and Air-Gapped", desc: "Runs inside the state's own walls, no external dependency" },
+      { title: "Sovereign On-Premises Core", desc: "Core hydrology engine runs on-premises inside state infrastructure, separated from agency alert gateways" },
     ],
     builtFor: [
       { title: "Defence & Armed Forces", desc: "Tactical riverine terrain intelligence, all-weather passability, and remote outpost flood warning" },
@@ -21,15 +21,15 @@ export const detailedProducts = [
     ],
     video: "/assets/opshydra_gif.mp4",
     howItWorks: [
-      { title: "Data collection", desc: "IMD AWS, radar, and satellite precipitation. Terrain and DEM. " },
-      { title: "Prediction engine", desc: "OpsUnity Hydra, India's first AI-enabled hydrology model, forecasts flash floods, extreme rainfall, and rainfall-induced landslides." },
+      { title: "Data collection", desc: "Live IMD AWS, Doppler radar, and satellite precipitation feeds. Terrain and DEM." },
+      { title: "Prediction engine", desc: "OpsUnity Hydra, our indigenous AI-enabled hydrology model, forecasts flash floods, extreme rainfall, and rainfall-induced landslides." },
       { title: "District Localisation", desc: "Risk mapped to the district, the village, and the valley. The warning names the place and the hour." },
-      { title: "Delivery", desc: "DM control room dashboard, SDMA channels, SMS, and other broadcast. On-premises, air-gapped." },
+      { title: "Delivery", desc: "On-premises DM control room dashboard connected to external SDMA, SMS, and CAP broadcast gateways." },
     ],
     stats: [
       { value: "3M+", label: "RIVERS AND STREAMS MAPPED", color: "orange" },
-      { value: "12h+", label: "ADVANCE WARNING", color: "black" },
-      { value: "100%", label: "SOURCE TRACED", color: "orange" },
+      { value: "Up to 12h", label: "ADVANCE WARNING (BASIN-DEPENDENT)", color: "black" },
+      { value: "Apr 2026", label: "IMD TECH ASSESSMENT CERT.", color: "orange" },
       { value: "100%", label: "MADE IN INDIA", color: "black" },
     ]
   },
@@ -41,15 +41,15 @@ export const detailedProducts = [
     body: "OpsVision is a domain-agnostic, ontology-driven operational intelligence engine. It fuses every asset, event and signal into one living model of your operation, runs entirely within your walls, and answers in seconds. Domain-agnostic by design: the same engine that advises police vehicle placement across 75 districts runs outage prediction for a power utility.",
     whatItDoes: [
       { title: "Response and Asset Optimisation", desc: "Offender Intelligence · One fingerprint match inside NAFIS reveals repeat offender, pattern, and next incident" },
-      { title: "Power and Utility Intelligence", desc: "Outages forecast, demand balanced, distribution optimised, losses closed" },
+      { title: "Power and Utility Intelligence", desc: "Outages forecast, demand balanced, distribution optimised, AT&C losses flagged/reduced (Target & Pilot sectors)" },
       { title: "Multi-Source Surveillance", desc: "Social, satellite, and drone signals fused into one live picture" },
       { title: "Any Domain, One Engine", desc: "If it generates operational data, OpsVision comprehends it" },
     ],
     builtFor: [
       { title: "Defence & Homeland Security", desc: "Tactical surveillance, perimeter watch, and mission dispatch command" },
-      { title: "Police and Emergency Response", desc: "District to state command, live across 75 districts in UP." },
-      { title: "Crime Records and Investigation", desc: "Automated profile generation and cross-state repeat offender tracing." },
-      { title: "Power and Utilities", desc: "Discoms, transmission, and generation under continuous watch" },
+      { title: "Police and Emergency Response (Live)", desc: "District to state command, live across 75 districts in UP (24 crore+ citizens served, < 6 min avg dispatch)." },
+      { title: "Crime Records and Investigation (Live)", desc: "Automated profile generation and cross-state repeat offender tracing across 36 States & UTs in NCRB NAFIS." },
+      { title: "Power and Utilities (Target / Pilot)", desc: "Discoms, transmission, and generation under continuous watch for AT&C loss flagging." },
       { title: "Critical Operations", desc: "Water, transport, telecom, healthcare, manufacturing, and logistics." },
     ],
     video: "/assets/opsvision.mp4",
@@ -60,9 +60,9 @@ export const detailedProducts = [
       { title: "Decision & Action", desc: "Delivers alerts, recommendations & workflow triggers, integrated with operational platforms, field tools & command centres." },
     ],
     stats: [
-      { value: "24 CR+", label: "CITIZENS COVERAGE", color: "black" },
+      { value: "24 CR+", label: "CITIZENS SERVED", color: "black" },
       { value: "1.34 CR+", label: "OFFENDER RECORDS", color: "orange" },
-      { value: "Sovereignty", label: "0 EXTERNAL CALLS, EVER", color: "black" },
+      { value: "0 Calls", label: "EXTERNAL CALLS IN AIR-GAPPED MODE", color: "black" },
       { value: "23% → 4%", label: "MISROUTED EMERGENCY CALLS", color: "orange" },
     ]
   },
@@ -92,22 +92,22 @@ export const detailedProducts = [
       { title: "Source-Traced Answers", desc: "Generates precise engineering answers with exact page, coordinate, and revision citations." },
     ],
     stats: [
-      { value: "90%", label: "FASTER PROCESSING", color: "black" },
-      { value: "100%", label: "SOURCE-TRACED ANSWERS", color: "orange" },
+      { value: "90%", label: "BENCHMARK SPEEDUP (INTERNAL)", color: "black" },
+      { value: "100%", label: "SOURCE-CITED RESPONSES", color: "orange" },
     ]
   },
   {
     id: "opsunity-ai",
     eyebrow: "THE SOVEREIGN AI FOUNDATION LAYER",
     name: "OpsUnity AI",
-    shortBody: "The sovereign AI operating system powering every JSPARK product. Agent swarms and language models running entirely inside your walls.",
-    body: "The AI operating system that powers every JSPARK product. Agent swarms, quant engines, mathematical models, and language models, all inside your walls, with no token limits and no external calls. It reasons at whatever depth the mission demands and never asks permission from a server outside your command.",
+    shortBody: "The sovereign AI operating system powered by a compiled deterministic runtime (zero-token hot path) with local LLM exception handling.",
+    body: "The AI operating system that powers every JSPARK product. Built on a compiled deterministic runtime (zero-token hot path) with local LLM exception handling, hardware-bounded throughput, and no per-token API billing. Runs sovereign on-premises with air-gapped mode supported for isolated installations.",
     whatItDoes: [
-      { title: "Runs fully air-gapped on your hardware, from edge to command centre", desc: "" },
-      { title: "Deploys a swarm of specialist AI agents that plan, execute, and verify operational workflows autonomously", desc: "" },
-      { title: "Fuses structured records, sensor feeds, imagery, documents, and human reports into one operational memory", desc: "" },
-      { title: "Answers any operational question in plain language, with the evidence behind it", desc: "" },
-      { title: "Unmetered: one licence, unlimited queries, unlimited depth", desc: "" },
+      { title: "Sovereign on-premises deployment on your hardware, with air-gapped mode for isolated installations", desc: "" },
+      { title: "Compiled deterministic runtime (zero-token hot path) with local LLM exception handling", desc: "" },
+      { title: "Sub-5ms latency on compiled rule triggers across fused operational records and sensor feeds", desc: "" },
+      { title: "Answers any operational question in plain language, with source-cited evidence behind it", desc: "" },
+      { title: "No per-token API billing: hardware-bounded throughput under one institutional licence", desc: "" },
     ],
     builtFor: [
       { title: "Defence and Homeland Security", desc: "Intelligence that never leaves the base" },
@@ -117,15 +117,15 @@ export const detailedProducts = [
     ],
     video: "/assets/opsunity.mp4",
     howItWorks: [
-      { title: "Bare-Metal Orchestration", desc: "Deploys across air-gapped server racks and edge computing nodes with zero internet dependency." },
-      { title: "Agent Swarm Allocation", desc: "Spawns autonomous specialist agents that inspect, compute, and verify mission objectives." },
-      { title: "Context Fusion Memory", desc: "Synthesizes multi-source operational data into a unified, high-speed knowledge matrix." },
-      { title: "Autonomous Action Loop", desc: "Dispatches commands, triggers fail-safe protocols, and updates command staff in real time." },
+      { title: "Bare-Metal Orchestration", desc: "Deploys on-premises across bare-metal server racks and edge nodes, with air-gapped mode for isolated networks." },
+      { title: "Compiled Deterministic Runtime", desc: "Executes routine rules on a zero-token hot path with sub-5ms compiled rule trigger latency." },
+      { title: "Local LLM Exception Handling", desc: "Invokes local sovereign models only for unstructured reasoning and exception handling." },
+      { title: "Verified Action Loop", desc: "Dispatches commands, triggers fail-safe protocols, and updates command staff in real time." },
     ],
     stats: [
-      { value: "Zero", label: "EXTERNAL CALLS", color: "orange" },
-      { value: "Unlimited", label: "QUERIES AND DEPTH", color: "black" },
-      { value: "72 Hours", label: "TO MISSION-READY", color: "black" },
+      { value: "0 Calls", label: "EXTERNAL CALLS IN AIR-GAPPED MODE", color: "orange" },
+      { value: "Zero-Token", label: "COMPILED HOT PATH", color: "black" },
+      { value: "72 Hours", label: "GUIDED PILOT DEMO (NDA-FIRST)", color: "black" },
       { value: "100%", label: "MADE IN INDIA", color: "orange" },
     ]
   }
